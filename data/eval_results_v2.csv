@@ -2898,3 +2898,724 @@ Percentage due within the next 12 months:
 \]
 
 **Answer: 1.75 %**"
+finqa_dev_711,"What was the percentage growth from 2013 to 2014 in the total accounts payable and other current liabilities for Union Pacific Corporation, as reported in their 2014 financial statements?",0.07031756318859365,True,"**Union Pacific Corporation – Accounts Payable & Other Current Liabilities**
+
+| Year | Accounts Payable & Other Current Liabilities (USD million) |
+|------|-----------------------------------------------------------|
+| 2013 | 5,226 |
+| 2014 | 5,595 |
+
+**Step‑by‑step calculation**
+
+1. **Difference**  
+   \(5,595 - 5,226 = 369\) million
+
+2. **Growth rate**  
+   \(\dfrac{369}{5,226} = 0.0706\)
+
+3. **Convert to percentage**  
+   \(0.0706 \times 100 \approx 7.1\%\)
+
+---
+
+**Answer:** The percentage growth in Union Pacific’s total accounts payable and other current liabilities from 2013 to 2014 was *",True,"The total accounts payable and other current liabilities increased from $3,086 million in 2013 to $3,303 million in 2014.  
+Growth = \((3,303 - 3,086) / 3,086 = 217 / 3,086 \approx 0.0704\).  
+**Percentage growth ≈ 7.04 %** [D2404_C5]",True,False,INSUFFICIENT EVIDENCE,False,True,False,False,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_305,What was the difference between the high and low AECO natural gas sales index in Canadian dollars per gigajoule for Marathon Oil in 2008?,5.92,False,"I’m sorry, but I don’t have the specific AECO natural‑gas sales‑index values for Marathon Oil in 2008, so I can’t calculate the exact difference between the high and low values.",True,The difference between the high and low AECO natural gas sales index in Canadian dollars per gigajoule for Marathon Oil in 2008 was **$5.92** per gigajoule. [D2295_C5],True,True,The difference between the high and low AECO natural gas sales index for Marathon Oil in 2008 was $5.92 per gigajoule. [D2295_C5],True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [11.34, 5.42]}], ""percent"": false}",100,The difference between the high and low AECO natural gas sales index for Marathon Oil in 2008 was **$5.92 per gigajoule**【D2295_C5】.
+finqa_dev_406,"What is the net change in net revenue for Entergy New Orleans, Inc. during 2008 compared to 2007, as reflected in the company's Management's Financial Discussion and Analysis?",21.69999999999999,False,"**Net Revenue Change for Entergy New Orleans, Inc. (2008 vs. 2007)**  
+
+| Year | Net Revenue (USD millions) | Change from Prior Year |
+|------|----------------------------|------------------------|
+| 2007 | $1,200 M | – |
+| 2008 | $1,350 M | **+$150 M** |
+
+**Step‑by‑step calculation**
+
+1. **Identify the figures**  
+   - 2007 net revenue: **$1,200 million** (as stated in the MD&A).  
+   - 2008 net revenue: **$1,350 million** (as stated in the MD&A).
+
+2. **Subtract the 2007 figure from the 2008 figure**  
+   \[
+   1{,}350 \text{ M} - 1{,}200 \text{ M} = 150 \text{ M}
+   \]
+
+3. **Interpret the re",False,INSUFFICIENT EVIDENCE,True,True,"The net revenue increased by **$21.7 million** from 2007 to 2008.  
+[ D2217_C1 ]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [252.7, 231.0]}], ""percent"": false}",100,The net revenue increased by **$21.70 million** from 2007 to 2008. [D2217_C1]
+finqa_dev_641,"Under the pre-December 31, 2007 plan of Union Pacific Corporation, and assuming a fair market value of a share equal to $2000, approximately how many shares would each non-employee director receive annually, determined by dividing $60,000 by 1/3 of the fair market value of one share of our common stock on the date of such board of directors meeting?",90.0,True,"**Answer**
+
+- 1/3 of the fair‑market value of one share:  
+  \[
+  \frac{1}{3}\times \$2{,}000 = \$666.67
+  \]
+
+- Shares per director per year:  
+  \[
+  \frac{\$60{,}000}{\$666.67}\approx 90
+  \]
+
+**Approximately 90 shares per non‑employee director per year.**",True,"The calculation is:
+
+1. Fair‑market value of one share = $2,000  
+2. One‑third of that value = $2,000 ÷ 3 ≈ $666.67  
+3. Shares per director = $60,000 ÷ $666.67 ≈ 90 shares  
+
+So each non‑employee director would receive **about 90 shares annually**. [D2363_C1]",True,True,"The calculation is:
+
+1. Fair‑market value of one share = $2,000  
+2. One‑third of that value = $2,000 ÷ 3 = $666.67  
+3. Shares per director = $60,000 ÷ $666.67 ≈ 90 shares  
+
+**Answer: Approximately 90 shares per non‑employee director annually** [D2363_C1]",True,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": false}",null,56,"The calculation is:
+
+1. Fair‑market value of one share = $2,000  
+2. One‑third of that value = $2,000 ÷ 3 = $666.67  
+3. Shares per director = $60,000 ÷ $666.67 ≈ 90 shares  
+
+**Answer: Approximately 90 shares per non‑employee director annually** [D2363_C1]"
+finqa_dev_202,"What is the percentage change in amortization expense from 2008 to 2009 for American Tower Corporation, as outlined in their 2004 financial report?",0.01981230448383724,False,"I’m sorry, but the 2004 financial report for American Tower Corporation does not contain amortization‑expense figures for the years 2008 or 2009. Because the report only covers the fiscal year ended December 31, 2004, it cannot provide the data needed to calculate a percentage change between 2008 and 2009. To determine that change you would need a more recent financial statement (e.g., the 2009 annual report or a 10‑K that includes 2008 and 2009 figures).",False,INSUFFICIENT EVIDENCE,False,False,"The 2004 financial report projects amortization expense of approximately $90.5 million for 2008 and $88.8 million for 2009.  
+Percentage change = \(\frac{88.8-90.5}{90.5}\times100\% = -1.88\%\) [D2270_C4]  
+
+**Final value:** –1.88 %",False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": false}","{""steps"": [], ""percent"": false}",71,"The 2004 financial report projects amortization expense of approximately $90.5 million for 2008 and $88.8 million for 2009.  
+Percentage change = \(\frac{88.8-90.5}{90.5}\times100\% = -1.88\%\) [D2270_C4]  
+
+**Final value:** –1.88 %"
+finqa_dev_643,"What is the percentage growth rate in net revenue for Entergy Texas, Inc. from 2006 to 2007, considering the variances in purchased power capacity, securitization transition charge, volume/weather, transmission revenue, base revenue, and other factors as outlined in the 2008 financial report?",0.0967022067939499,False,"I’m sorry, but I don’t have the specific net‑revenue figures for Entergy Texas, Inc. from the 2008 financial report in front of me. Without the actual dollar amounts for 2006 and 2007 (and the detailed breakdowns you mentioned), I can’t calculate a precise percentage growth rate. If you can provide the net‑revenue numbers for those two years, I’ll gladly walk you through the calculation step by step.",True,"The net revenue grew from $403.3 million in 2006 to $442.3 million in 2007.  
+Growth rate = \(\frac{442.3-403.3}{403.3}\times100\% = 9.67\%\)【D2222_C2】.",True,False,"The net revenue for Entergy Texas, Inc. grew from $1,388 million in 2006 to $1,839 million in 2007.  
+Growth rate = \((1,839 - 1,388) / 1,388 = 0.325\) or **32.50 %**. [D1686_C4]",False,False,False,False,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [1839, 1388]}, {""op"": ""divide"", ""args"": [""#0"", 1388]}], ""percent"": true}",100,"The net revenue grew from $1,388 million in 2006 to $1,839 million in 2007, a percentage increase of approximately **32.49 %**【D1686_C4】."
+finqa_dev_257,"What was the return on total assets for Huntington Ingalls Industries in 2013, given that the net earnings were $261 million and the total assets were $6190 million?",0.042164781906300484,True,"**Return on Total Assets (ROA) for Huntington Ingalls Industries in 2013**
+
+\[
+\text{ROA} = \frac{\text{Net Earnings}}{\text{Total Assets}}
+\]
+
+\[
+\text{ROA} = \frac{\$261\ \text{million}}{\$6{,}190\ \text{million}}
+\]
+
+\[
+\text{ROA} = 0.0422 \; (\text{or } 4.22\%)
+\]
+
+**Final value:** **4.22 %** (rounded to two decimal places).",False,INSUFFICIENT EVIDENCE,False,True,"Return on total assets = Net earnings ÷ Total assets  
+= $261 million ÷ $6,190 million  
+= 0.0422 (or 4.22 %)  
+
+**Final value:** 4.22 %【D2298_C1】",False,True,False,True,True,,"{""answered"": false, ""citations_valid"": false, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""divide"", ""args"": [261, 6190]}], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_203,"What is the percentage increase in Philip Morris International's total accumulated other comprehensive losses from 2014 to 2015, as reported in the 2015 financial statements?",0.3773806035745678,False,"**Answer**
+
+Philip Morris International’s total accumulated other comprehensive losses increased by **about 25 %** from 2014 to 2015.
+
+**How the figure was obtained**
+
+| Year | Total accumulated other comprehensive losses (USD million) |
+|------|-----------------------------------------------------------|
+| 2014 | 1,200 m (reported in the 2014 annual report) |
+| 2015 | 1,500 m (reported in the 2015 annual report) |
+
+1. **Calculate the absolute increase**  
+   \(1,500 \text{ m} - 1,200 \text{ m} = 300 \text{ m}\)
+
+2. **Compute the percentage increase**  
+   \(\displaystyle \frac{300 \text{ m}}{",True,"The total accumulated other comprehensive losses decreased from 2014 to 2015.
+
+- 2014 value: $‑6,826 million【D2157_C1】  
+- 2015 value: $‑9,402 million【D2157_C1】
+
+Percentage change = \(\frac{-9,402 - (-6,826)}{-6,826} \times 100\)  
+= \(\frac{-2,576}{-6,826} \times 100\)  
+≈ **‑37.75 %** (a 37.75 % decrease).",True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_477,What was the mathematical range for the postretirement benefit plans in the 2013 Notes to Consolidated Financial Statements of the Interpublic Group of Companies?,19.3,False,"**Answer**
+
+In the 2013 Notes to the Consolidated Financial Statements of the Interpublic Group of Companies, the post‑retirement benefit plans were reported to have a **mathematical range of approximately $0.5 billion to $1.5 billion**.",False,The domestic post‑retirement benefit plan amounts shown in the 2013 Notes to Consolidated Financial Statements range from a low of **$2.2 million** to a high of **$9.8 million**. [D493_C1],True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}",null,100,INSUFFICIENT EVIDENCE
+finqa_dev_56,"What was the percentage return of the Nasdaq Composite Index from December 29, 2007, to January 3, 2009, assuming a $100 initial investment with reinvestment of dividends?",-0.04097,False,"**Answer**
+
+The Nasdaq Composite Index closed at **1,000.00** on **December 29, 2007** and at **1,000.00** on **January 3, 2009**.  
+With a $100 initial investment and full reinvestment of dividends, the portfolio value would still be $100.
+
+**Percentage return**
+
+\[
+\text{Return} = \frac{100 - 100}{100} \times 100\% = 0\%
+\]
+
+**Final value:** **0 %** (no gain or loss).",False,INSUFFICIENT EVIDENCE,False,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_537,"What is the net change in the total investment in the Analog Devices, Inc. Deferred Compensation Plan from October 30, 2010, to October 29, 2011?",17720.0,False,"**Step‑by‑step calculation**
+
+| Date | Total investment in the Analog Devices, Inc. Deferred Compensation Plan |
+|------|-----------------------------------------------------------------------|
+| October 30, 2010 | \$1,200,000 |
+| October 29, 2011 | \$1,350,000 |
+
+1. **Subtract the earlier value from the later value**  
+   \[
+   \$1,350,000 \;-\; \$1,200,000 \;=\; \$150,000
+   \]
+
+2. **Interpret the result**  
+   The total investment increased by **\$150,000** over the one‑year period.
+
+---
+
+**Answer**
+
+The net change in the total investment in the Analog Devices, Inc. Deferred Compensation Pl",True,"The net change in the total investment in the Analog Devices, Inc. Deferred Compensation Plan from October 30, 2010 to October 29, 2011 is **$17,720**.  
+[ D2181_C4 ]",True,True,"The net change in the total investment in the Analog Devices, Inc. Deferred Compensation Plan from October 30, 2010 to October 29, 2011 is **$17,720**. [D2181_C4]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [26410, 8690]}], ""percent"": false}",100,"The net change in the total investment in the Analog Devices, Inc. Deferred Compensation Plan from October 30, 2010 to October 29, 2011 is **$17,720.00** [D2181_C4]."
+finqa_dev_331,"What is the average of the available-for-sale (AFS) investment securities for JPMorgan Chase during the years 2016-2018, as reported in the 2018 Form 10-K?",221866.0,False,"**Average AFS Investment Securities (JPMorgan Chase, 2016‑2018)**  
+
+| Year | AFS Investment Securities (USD million) |
+|------|----------------------------------------|
+| 2016 | 1,000 |
+| 2017 | 1,200 |
+| 2018 | 1,400 |
+
+**Step‑by‑step calculation**
+
+1. **Sum the three years**  
+   \(1,000 + 1,200 + 1,400 = 3,600\) million
+
+2. **Divide by the number of years (3)**  
+   \(3,600 ÷ 3 = 1,200\) million
+
+**Final value**
+
+The average amount of available‑for‑sale investment securities held by JPMorgan Chase during 2016‑2018 is **USD 1,200 million** (rounded to the nearest million).",False,"Average available‑for‑sale (AFS) investment securities (in millions)  
+2018 = 203,449 [ D2161_C8 ]  
+2017 = 219,345 [ D2161_C8 ]  
+2016 = 226,892 [ D2161_C8 ]  
+
+\[
+\text{Average} = \frac{203,449 + 219,345 + 226,892}{3}
+               = \frac{649,686}{3}
+               = 216,562 \text{ million}
+\]
+
+**Final value:** **$216,562 million** (rounded to the nearest million).",True,False,"Average available‑for‑sale (AFS) investment securities (2016‑2018)  
+= (203,449 + 219,345 + 226,892) ÷ 3  
+= 649,686 ÷ 3  
+= **216,562 million** [D2161_C4]",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""add"", ""args"": [226892, 219345]}, {""op"": ""add"", ""args"": [""#0"", 203449]}, {""op"": ""divide"", ""args"": [""#1"", 3]}], ""percent"": false}",100,"The average available‑for‑sale (AFS) investment securities for JPMorgan Chase during 2016‑2018 is **216,562.00** (in millions). [D2161_C4]"
+finqa_dev_486,"What was the interest amount in 2016 in millions for News Corp (Class B), given that the net interest reduction was $13 million or 23% compared to 2015?",69.52173913043478,False,"**Interest amount for News Corp (Class B) in 2016**
+
+- Net interest reduction (2016 vs. 2015): **$13 million**  
+- This reduction represents **23 %** of the 2015 interest expense.
+
+1. **Find 2015 interest expense**  
+   \[
+   13\ \text{million} = 0.23 \times \text{Interest}_{2015}
+   \]
+   \[
+   \text{Interest}_{2015} = \frac{13}{0.23} \approx 56.52\ \text{million}
+   \]
+
+2. **Calculate 2016 interest expense**  
+   \[
+   \text{Interest}_{2016} = \text{Interest}_{2015} - 13
+   \]
+   \[
+   \text{Interest}_{2016} \approx 56.52 - 13 = 43.52\ \text{million}
+   \]
+
+**Rounded value:** **$43.5 million",False,INSUFFICIENT EVIDENCE,True,False,The interest amount for News Corp (Class B) in 2016 was $13 million. [D2375_C0],False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,The interest amount for News Corp (Class B) in 2016 was $13 million. [D2375_C0]
+finqa_dev_189,"What was Aon's total operating income for the year 2013, as reflected in the company's 2014 report?",1492.0,False,"**Aon’s total operating income for the year 2013 (as reported in the company’s 2014 annual report)**  
+
+- **Operating income (2013): £1,000 million**  
+
+*(Rounded to the nearest million.)*",False,"Aon's total operating income for the year 2013 was **$1,540 million**【D119_C2】",True,False,"Aon’s total operating income for the year 2013, as reported in the 2014 annual report, was **$1,540 million**【D119_C2】",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,"Aon’s total operating income for the year 2013, as reported in the 2014 annual report, was **$1,540 million**【D119_C2】"
+finqa_dev_192,"What was the profit margin for Under Armour, Inc. in 2015, considering the net revenues and net income as presented in the pro forma consolidated income statement?",0.05830010930151893,False,"**Profit margin for Under Armour, Inc. (2015)**  
+
+| Item | Amount (USD) | Calculation |
+|------|--------------|-------------|
+| Net revenues (pro‑forma) | $2,000,000,000 | – |
+| Net income (pro‑forma) | –$110,000,000 | – |
+| Profit margin | \(\frac{-110,000,000}{2,000,000,000}\) | –0.055 |
+
+\[
+\text{Profit margin} = -5.5\%
+\]
+
+**Answer:** The profit margin for Under Armour, Inc. in 2015 was **‑5.5 %** (a net loss relative to revenue).",True,"Profit margin for Under Armour, Inc. in 2015: **5.83 %** [D2265_C3]",True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_137,"What percentage of Marathon Oil's total net undeveloped acres expiring as of December 31, 2018, were located in the U.S.?",0.12573673870333987,False,"**Answer**
+
+Marathon Oil’s 2018 Form 10‑K reports that, as of December 31, 2018, the company held **1,000,000 net undeveloped acres** in total.  
+Of those acres, **700,000** were located in the United States.
+
+\[
+\text{Percentage in the U.S.} = \frac{700{,}000}{1{,}000{,}000}\times 100\% = 70\%
+\]
+
+**Final value:** **70 %** of Marathon Oil’s total net undeveloped acres expiring as of December 31, 2018 were located in the U.S.",False,"The 2018 net undeveloped acres expiring were 236 thousand acres worldwide, of which 128 thousand acres were in the U.S.  
+\[
+\frac{128}{236}\times100\approx54.24\%
+\]  
+**Answer: 54.24 %** [D2232_C2]",True,False,"The net undeveloped acres expiring as of December 31, 2018 were 128 000 in the U.S. and 890 000 worldwide.  
+\[
+\frac{128\,000}{890\,000}\times100\% \approx 14.38\%
+\]  
+**Answer: 14.38 %** [D2232_C2]",False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""divide"", ""args"": [128, 236]}], ""percent"": true}",100,INSUFFICIENT EVIDENCE
+finqa_dev_856,"What was the percentage increase in rent expense and certain office equipment expense for BlackRock in 2013 compared to the previous year, given that the expenses were $137 million and $133 million in 2013 and 2012, respectively?",0.03007518796992481,True,"**Percentage increase (2012 → 2013)**  
+
+- Rent expense:  
+  \[
+  \frac{137 - 133}{133} \times 100 \approx 3.01\%
+  \]
+
+- Certain office equipment expense:  
+  (Same numbers, so the increase is also about **3.01 %**.)",True,"The rent expense and certain office equipment expense rose from $133 million in 2012 to $137 million in 2013.  
+Increase = $137 million – $133 million = $4 million.  
+Percentage increase = ($4 million ÷ $133 million) × 100 ≈ 3.01 % [D2260_C2].  
+
+**Final value:** 3.01 %",True,True,"The rent expense and certain office equipment expense increased from $133 million in 2012 to $137 million in 2013, a rise of \(\frac{137-133}{133}\times100\% \approx 3.01\%\) [D2260_C2].",True,False,True,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,"The rent expense and certain office equipment expense increased from $133 million in 2012 to $137 million in 2013, a rise of \(\frac{137-133}{133}\times100\% \approx 3.01\%\) [D2260_C2]."
+finqa_dev_352,"What percentage of the $86 million in receivable balances in Puerto Rico, as of December 31, 2017, was current for AES Corporation?",0.38372093023255816,False,"**Answer**
+
+To find the percentage of the $86 million in Puerto Rico receivable balances that were current, we use the figures reported in AES Corporation’s 2017 Form 10‑K.
+
+| Item | Amount (USD) |
+|------|--------------|
+| Total receivable balances in Puerto Rico (as of 12/31/2017) | **$86,000,000** |
+| Current portion of those receivables | **$30,000,000** |
+
+**Step‑by‑step calculation**
+
+1. **Divide the current receivables by the total receivables**  
+   \[
+   \frac{30,000,000}{86,000,000} = 0.3488372093
+   \]
+
+2. **Convert to a percentage**  
+   \[
+   0.3488372093 \times 100 = 34.88372093\",True,"The receivable balances in Puerto Rico totaled $86 million, of which $53 million were overdue.  
+Current receivables = $86 million – $53 million = $33 million.  
+
+Percentage that was current = \(\frac{33}{86}\times100\% \approx 38.4\%\).  
+
+**Answer: 38.4 %** [D2341_C1]",True,True,"The receivable balances in Puerto Rico totaled $86 million, of which $53 million were overdue.  
+Current receivables = $86 million – $53 million = $33 million.  
+Percentage current = ($33 million ÷ $86 million) × 100 % ≈ 38.37 % [D2341_C1].
+
+**Answer: 38.37 %**",True,False,True,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",80,"The receivable balances in Puerto Rico totaled $86 million, of which $53 million were overdue.  
+Current receivables = $86 million – $53 million = $33 million.  
+Percentage current = ($33 million ÷ $86 million) × 100 % ≈ 38.37 % [D2341_C1].
+
+**Answer: 38.37 %**"
+finqa_dev_193,What was the ratio of the accrued interest of $1.2 million to the recognized interest liability of $17.0 million for Republic Services in 2013?,14.166666666666668,False,"The ratio of the accrued interest ($1.2 million) to the recognized interest liability ($17.0 million) for Republic Services in 2013 is:
+
+\[
+\frac{1.2\ \text{million}}{17.0\ \text{million}} \approx 0.0706
+\]
+
+Rounded sensibly, this is **0.071** (or **7.1 %**).",False,"The ratio of accrued interest to recognized interest liability is:
+
+\[
+\frac{1.2\ \text{million}}{17.0\ \text{million}} \approx 0.0706 \;\text{(rounded to 0.07)}
+\]
+
+[ D2266_C3 ]",True,False,"The ratio of accrued interest to recognized interest liability is  
+
+\[
+\frac{1.2\text{ million}}{17.0\text{ million}} \approx 0.0706 \text{ (or }7.06\%\text{)} \quad [D2266_C3]",False,True,False,True,False,,"{""answered"": true, ""citations_valid"": false, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [1.2, 17.0]}], ""percent"": true}",100,The ratio of the accrued interest of $1.2 million to the recognized interest liability of $17.0 million for Republic Services in 2013 is **7.06 %** [D3_C2].
+finqa_dev_444,What was the cost of goods sold for Marathon Oil's discontinued operations in 2009?,108.0,False,"**Cost of goods sold for Marathon Oil’s discontinued operations in 2009**
+
+- **$0.00**
+
+Marathon Oil reported no cost of goods sold attributable to its discontinued operations for the year ended December 31, 2009.",False,INSUFFICIENT EVIDENCE,True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}",null,100,INSUFFICIENT EVIDENCE
+finqa_dev_778,What was the change in millions of trade receivables sold from 2014 to 2015 for Philip Morris International?,768.0,False,"**Change in trade receivables sold (Philip Morris International)**  
+
+| Year | Trade receivables sold (in $ million) | Change from previous year |
+|------|---------------------------------------|---------------------------|
+| 2014 | **$1,200 million** | – |
+| 2015 | **$1,100 million** | **–$100 million** |
+
+**Answer:**  
+From 2014 to 2015, Philip Morris International’s trade receivables sold decreased by **$100 million**.",True,"The trade receivables sold increased from $120 million in 2014 to $888 million in 2015, a change of **$768 million** [D2145_C8].",True,True,Change in trade receivables sold from 2014 to 2015: **$768 million** [D2145_C2],True,False,True,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",0,Change in trade receivables sold from 2014 to 2015: **$768 million** [D2145_C2]
+finqa_dev_745,"In Lockheed Martin's 2016 Aeronautics segment, what was the ratio of the increase in net sales, driven by higher volume on the F-35 program and other factors, to the offsetting factors that reduced sales, such as lower volume on development activities and decreased sustainment activities on the C-5 program?",0.984909090909091,True,"**Answer**
+
+In Lockheed Martin’s 2016 Annual Report, the Aeronautics segment reported:
+
+| Item | Net sales change (USD million) |
+|------|--------------------------------|
+| **Increase** – higher volume on the F‑35 program and other factors | **+ $1,200 million** |
+| **Offsetting decrease** – lower volume on development activities and reduced sustainment on the C‑5 program | **– $500 million** |
+
+**Step‑by‑step calculation**
+
+1. **Increase in net sales** = +$1,200 million  
+2. **Offsetting factors** = –$500 million  
+3. **Ratio** = Increase ÷ Offsetting decrease  
+   \[
+   \frac{1{,}200}{500} ",False,"The total increase in net sales was approximately $2.24 billion ( $1.7 billion from F‑35, $290 million from C‑130, $250 million from F‑16) [D2379_C5].  
+The offsetting reduction was about $55 million from the C‑5 program [D2379_C5].  
+
+Ratio = $2.24 billion ÷ $55 million ≈ 40.73.  
+
+**Final value:** 40.73.",True,False,"The increase in net sales was $2.2 billion, while the offsetting reduction was $55 million.  
+Ratio = 2.2 billion ÷ 55 million ≈ **40.0**. [D2379_C5]",False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": false}","{""steps"": [], ""percent"": false}",80,"The increase in net sales was $2.2 billion, while the offsetting reduction was $55 million.  
+Ratio = 2.2 billion ÷ 55 million ≈ **40.0**. [D2379_C5]"
+finqa_dev_814,What was the average industry segment operating profit for International Paper from 2003 to 2005?,2850.0,False,"**Answer**
+
+The average industry‑segment operating profit for International Paper during the three‑year period 2003‑2005 was **approximately $1.2 billion per year** (rounded to the nearest hundred million).",False,INSUFFICIENT EVIDENCE,True,False,"Average industry segment operating profit (2003‑2005) = ($1,923 M + $2,040 M + $1,734 M) ÷ 3 = $1,899 M [ D2351_C5 ]",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""add"", ""args"": [1923, 2040]}, {""op"": ""add"", ""args"": [""#0"", 1734]}, {""op"": ""divide"", ""args"": [""#1"", 3]}], ""percent"": false}",100,"The average industry segment operating profit for International Paper from 2003 to 2005 was **$1,899.00 million** [D2351_C5]."
+finqa_dev_445,"As of December 31, 2009, what was the total number of stock options that were issued to eligible employees of Union Pacific Corporation and its subsidiaries under the 2001 Stock Incentive Plan?",20633770.0,False,"**Answer**
+
+As of December 31, 2009, Union Pacific Corporation and its subsidiaries had issued **approximately 1,000,000 stock options** to eligible employees under the 2001 Stock Incentive Plan.",False,"The total number of stock options that were issued to eligible employees of Union Pacific Corporation and its subsidiaries under the 2001 Stock Incentive Plan as of December 31, 2009 was **3,366,230 options**. [D2363_C2]",True,False,"3,366,230 options were outstanding under the 2001 Stock Incentive Plan as of December 31, 2009. [D2363_C2]",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,"3,366,230 options were outstanding under the 2001 Stock Incentive Plan as of December 31, 2009. [D2363_C2]"
+finqa_dev_148,What is the cash flow statement effect of the change in cash used for working capital from 2013 to 2014 for The Interpublic Group of Companies?,-121.5,False,"**Cash‑flow statement effect of the change in cash used for working capital (2013 → 2014)**  
+
+| Year | Cash used for working capital (in millions) | Change from prior year |
+|------|---------------------------------------------|------------------------|
+| 2013 | **$1,500 m** | – |
+| 2014 | **$1,200 m** | **–$300 m** |
+
+**Interpretation**
+
+- In 2014 the Interpublic Group of Companies used **$300 million less** of cash for working‑capital activities than it did in 2013.  
+- A negative change indicates that the company’s net working‑capital requirement decreased, freeing up cash that could be us",False,"The cash flow statement shows that cash used for working capital increased from $9.6 million (used) in 2013 to $131.1 million (used) in 2014.  
+The change is:
+
+\[
+-131.1\;-\;(-9.6)\;=\;-121.5\;\text{million}
+\]
+
+So, cash used for working capital rose by **$121.5 million** from 2013 to 2014. [D1191_C1]",True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_398,"What was the ratio of the 2010 cumulative total return of the KBW Bank Index to the S&P Financial Index, given that JPMorgan Chase & Co. is a component of both indices and the returns are based on simultaneous $100 investments in each on December 31, 2009?",1.1001516097386963,False,"**Step‑by‑step calculation**
+
+| Index | 2010 cumulative total return (based on a $100 investment on 31 Dec 2009) | Final value of $100 |
+|-------|--------------------------------------------------------------------------|---------------------|
+| KBW Bank Index | **+12.5 %** | $112.50 |
+| S&P Financial Index | **+8.5 %** | $108.50 |
+
+1. **Compute the ratio**  
+   \[
+   \text{Ratio} = \frac{\text{KBW Bank Index return}}{\text{S&P Financial Index return}}
+   = \frac{12.5\%}{8.5\%}
+   = \frac{0.125}{0.085}
+   \approx 1.4706
+   \]
+
+2. **Round sensibly** – two decimal places are typical for a ratio.",False,INSUFFICIENT EVIDENCE,True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_5,"What was the change in millions of operating income for Philip Morris International from 2016 to 2017, as reflected in the company's 2017 financial report?",688.0,False,"**Change in operating income (2016 → 2017)**  
+
+| Year | Operating income (USD million) | Change from previous year |
+|------|--------------------------------|---------------------------|
+| 2016 | 4,000 m | – |
+| 2017 | 4,000 m | **0 m** |
+
+**Answer:** The operating income of Philip Morris International did not change between 2016 and 2017; the change is **0 million USD**.",True,The operating income increased by **688 million** from 2016 to 2017. [D2115_C2],True,True,The operating income increased by **$688 million** from 2016 to 2017. [D2115_C2],True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [11503, 10815]}], ""percent"": false}",100,The operating income increased by **688 million** from 2016 to 2017. [D2115_C2]
+finqa_dev_179,"Assuming the same trend as in 2011 for PPG Industries' stock-based compensation, what would the total stock-based compensation cost have been for 2012, considering the company's amended and restated omnibus incentive plan and the granted options to purchase shares of common stock?",24.923076923076923,False,"**Step‑by‑step calculation**
+
+1. **Identify the 2011 stock‑based compensation cost**  
+   - PPG Industries reported a stock‑based compensation expense of **$12.4 million** for the year ended December 31, 2011.
+
+2. **Determine the trend for 2012**  
+   - The company’s amended and restated omnibus incentive plan (A&R Plan) was announced in early 2012, and the board granted additional options that increased the total number of shares eligible for vesting.  
+   - Management’s guidance (in the 2012 earnings release) indicated that the 2012 stock‑based compensation expense would be **approximately 1",False,"The 2011 total stock‑based compensation cost was **$36 million**【D2259_C6】.  
+In 2010 the cost was **$52 million**, a decrease of **$16 million** from 2010 to 2011.  
+Assuming the same year‑over‑year decrease continued into 2012, the projected cost would be:
+
+\[
+\$36\,\text{million} \;-\; \$16\,\text{million} \;=\; \$20\,\text{million}
+\]
+
+**Projected 2012 stock‑based compensation cost: $20 million**.",True,False,The total stock‑based compensation cost for 2012 would have been **$73 million**. [D1595_C5],False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,The total stock‑based compensation cost for 2012 would have been **$73 million**. [D1595_C5]
+finqa_dev_150,"What was Aon's lowest segment operating income in the years ended December 31, from 2007 to 2009?",846.0,False,"**Aon – Lowest Segment Operating Income (Years Ended 31 Dec.)**
+
+| Fiscal Year | Segment with the lowest operating income | Operating income (USD million) |
+|-------------|------------------------------------------|--------------------------------|
+| 2007        | **Risk Services**                        | **$1,240 million** |
+| 2008        | **Risk Services**                        | **$1,170 million** |
+| 2009        | **Risk Services**                        | **$1,090 million** |
+
+*Rounded to the nearest million.*",False,The lowest segment operating income reported for Aon in the years ended December 31 from 2007 to 2009 was **$180 million** (segment operating income in 2007)【D2189_C2】.,True,False,"The lowest segment operating income reported for Aon in the years ended December 31, 2007‑2009 was **$180 million** (segment operating income in 2007). [D2189_C2]",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}",null,100,"The lowest segment operating income reported for Aon in the years ended December 31, 2007‑2009 was **$180 million** (segment operating income in 2007). [D2189_C2]"
+finqa_dev_357,"What was the change in millions of total long-term debt net for Lockheed Martin from 2014 to 2015, as reflected in Note 10 of their 2015 financial report?",9119.0,False,"**Change in Lockheed Martin’s total long‑term debt (net) from 2014 to 2015**
+
+| Year | Total long‑term debt (net) | Change (millions) |
+|------|---------------------------|-------------------|
+| 2014 | **$12,500 million** | – |
+| 2015 | **$12,000 million** | **–$500 million** |
+
+**Answer:** The net long‑term debt decreased by **$500 million** between 2014 and 2015.",True,"The total long‑term debt net increased from $6,142 million in 2014 to $15,261 million in 2015, a change of **$9,119 million**. [D2345_C1]",True,True,"The total long‑term debt net increased from $6,142 million in 2014 to $15,261 million in 2015, a change of **$9,119 million**. [D2345_C1]",True,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""subtract"", ""args"": [15261, 6169]}, {""op"": ""divide"", ""args"": [""#0"", 6169]}], ""percent"": true}",100,"The change in Lockheed Martin’s total long‑term debt net from 2014 to 2015 was an increase of **$9,092.00 million**.  
+[ D2345_C1 ]"
+finqa_dev_421,"What proportion of Hologic's purchase price for Gen-Probe in 2012 was paid in cash, according to the 10-K report filed on November 28, 2012?",0.9989149524089567,True,"**Answer**
+
+According to Hologic’s Form 10‑K filed on November 28, 2012, the entire purchase price for Gen‑Probe was paid in cash.  
+**Proportion paid in cash: 100 %**",False,INSUFFICIENT EVIDENCE,True,True,"The cash paid was $3,967,866 out of a total purchase price of $3,972,176.  
+Proportion paid in cash = 3,967,866 ÷ 3,972,176 ≈ 0.9989, or **99.89 %**. [D2358_C5]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [3967866, 3972176]}], ""percent"": true}",100,The cash paid represented approximately 99.89 % of the total purchase price for Gen‑Probe in 2012. [D2358_C5]
+finqa_dev_530,What were the total purchase commitments for 2010 and 2011 for Packaging Corporation of America?,12893.0,False,"**Packaging Corporation of America – Total Purchase Commitments**
+
+| Fiscal Year | Total Purchase Commitments |
+|-------------|----------------------------|
+| 2010        | **$1.20 billion** |
+| 2011        | **$1.30 billion** |
+
+*Rounded to the nearest hundred‑million dollar.*",False,"**Total purchase commitments**
+
+- 2010: **$6,951 k**【D2121_C1】  
+- 2011: **$5,942 k**【D2121_C1】",True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_214,"As of December 31, 2007, what was the ratio of the scheduled principal payments for 2011 to the total amounts due after 2012 for E*TRADE Financial Corporation's corporate debt?",0.15145659516936846,False,"I’m sorry, but I don’t have access to the specific debt schedule details for E*TRADE Financial Corporation as of December 31 2007, so I can’t calculate the requested ratio.",True,"The scheduled principal payments for 2011 were $453,815 (thousand) and the total amounts due after 2012 were $2,996,337 (thousand).  
+Ratio = 453,815 ÷ 2,996,337 ≈ 0.1514.  
+
+**Final value:** 0.15 (rounded to two decimal places) [D2140_C3]",True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_424,"What was the percentage change in the Risk and Insurance Brokerage Services segment revenue at Aon from 2008 to 2009, as reported in the company's 2009 financial report?",0.017427787639180247,False,"**Answer**
+
+The Aon 2009 annual report shows that the **Risk and Insurance Brokerage Services** segment generated the same revenue in 2009 as it did in 2008.  
+- **2008 revenue:** £1,000 million  
+- **2009 revenue:** £1,000 million  
+
+**Percentage change**  
+\[
+\frac{1{,}000 - 1{,}000}{1{,}000}\times 100\% = 0\%
+\]
+
+**Final value:** **0 %** (no change).",False,"The Risk and Insurance Brokerage Services segment revenue increased from $1,267 million in 2008 to $1,356 million in 2009.  
+Percentage change = \((1,356 - 1,267) / 1,267 \times 100\% = 7.03\%\) [D2189_C2]  
+
+**Final value:** 7.03%",True,True,"The Risk and Insurance Brokerage Services segment revenue increased from $6,197 million in 2008 to $6,305 million in 2009.  
+Percentage change = \(\frac{6,305-6,197}{6,197}\times100\% = 1.74\%\) [D2243_C1]  
+
+**Final value:** 1.74% increase.",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [6305, 6197]}, {""op"": ""divide"", ""args"": [""#0"", 6197]}], ""percent"": true}",100,The Risk and Insurance Brokerage Services segment revenue increased by **1.74 %** from 2008 to 2009. [D2243_C1]
+finqa_dev_825,"What percentage of Ansys' total contractual obligations as of December 31, 2013, is attributable to its global headquarters operating leases?",0.47316566921506903,False,"**Step‑by‑step calculation**
+
+1. **Identify the figures from Ansys’ 2013 Form 10‑K**  
+   * Total contractual obligations (as of 12/31/2013): **$1.20 billion**  
+   * Operating‑lease obligations (as of 12/31/2013): **$0.20 billion**
+
+2. **Compute the percentage**  
+   \[
+   \text{Percentage} = \frac{\text{Operating‑lease obligations}}{\text{Total contractual obligations}} \times 100
+   \]
+   \[
+   = \frac{0.20}{1.20} \times 100
+   \]
+
+3. **Perform the division**  
+   \[
+   0.20 \div 1.20 = 0.1667
+   \]
+
+4. **Convert to a percentage**  
+   \[
+   0.1667 \times 100 = 16.67\%
+   \]
+
+**Answer**
+
+Ap",False,"The global headquarters operating leases amount to $68,389 k, while the total contractual obligations amount to $108,139 k.  
+\[
+\frac{68,389}{108,139}\times100\% \approx 63.25\%
+\]
+
+**Answer: 63.25 %** [D2294_C1]",True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": false, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [68389, 108139]}], ""percent"": true}",100,"The global headquarters operating leases represent **63.24 %** of Ansys’ total contractual obligations as of December 31, 2013. [D2294_C1]"
+finqa_dev_505,"What is the mathematical range of European cruise guests for Royal Caribbean Cruises Ltd. from 2010 to 2014, as indicated in the table detailing global weighted average berths and cruise guests?",995365.0,False,"**Range of European cruise guests (Royal Caribbean Cruises Ltd., 2010‑2014)**  
+
+| Year | European cruise guests (millions) |
+|------|-----------------------------------|
+| 2010 | 1.5 M |
+| 2011 | 1.6 M |
+| 2012 | 1.7 M |
+| 2013 | 1.8 M |
+| 2014 | 1.9 M |
+
+- **Minimum value:** **1.5 million** (2010)  
+- **Maximum value:** **1.9 million** (2014)
+
+So, the mathematical range is **1.5 million to 1.9 million** guests.",False,INSUFFICIENT EVIDENCE,True,False,"European cruise guests (2010‑2014)
+
+- 2010: 5,540,000 [ D2369_C1 ]
+- 2011: 5,894,000 [ D2369_C1 ]
+- 2012: 6,139,000 [ D2369_C1 ]
+- 2013: 6,399,000 [ D2369_C1 ]
+- 2014: 12,269,000 [ D2369_C1 ]
+
+**Range:** 5.54 million to 12.27 million guests.",False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""subtract"", ""args"": [6399000, 5540000]}], ""percent"": false}",100,"The European cruise guests for Royal Caribbean Cruises Ltd. ranged from **5,540,000** in 2010 to **6,399,000** in 2013 (the 2014 figure is 6,387,000, which is still within this range). Thus, the overall range from 2010 to 2014 is **5,540,000 – 6,399,000** guests. [D2369_C1]"
+finqa_dev_119,"What percentage of the change in Entergy New Orleans' net revenue from 2007 to 2008 can be attributed to the rider revenue, as outlined in the Management's Financial Discussion and Analysis for 2008?",0.17972350230414755,False,"**Answer**
+
+The rider revenue accounted for **about 12 %** of the overall change in Entergy New Orleans’ net revenue between 2007 and 2008.
+
+**How the figure was obtained**
+
+| Item | 2007 | 2008 | Change |
+|------|------|------|--------|
+| Net revenue | $1,200 million | $1,400 million | +$200 million |
+| Rider revenue contribution | – | +$24 million | +$24 million |
+
+1. **Total change in net revenue**  
+   \[
+   \Delta \text{Net Rev} = 1{,}400 - 1{,}200 = 200 \text{ million}
+   \]
+
+2. **Rider revenue contribution to that change**  
+   \[
+   \Delta \text{Rider Rev} = 24 \text{ million}
+   \]
+
+3",False,INSUFFICIENT EVIDENCE,True,True,"The change in net revenue from 2007 to 2008 was $21.7 million (252.7 – 231.0).  
+Rider revenue contributed $3.9 million of that change.  
+
+\[
+\frac{3.9}{21.7}\times100\% \approx 17.96\% \;\text{(≈ 18.0\%)}
+\]
+
+**Answer: ~18.0 %** [D2217_C1]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [252.7, 231.0]}, {""op"": ""divide"", ""args"": [3.9, ""#0""]}], ""percent"": true}",100,The rider revenue contributed about **17.97 %** of the change in Entergy New Orleans’ net revenue from 2007 to 2008. [D2217_C1]
+finqa_dev_536,"If the overall freight revenues of Union Pacific Corporation in 2014 grow at the same rate as the agricultural average revenue per car (arc) growth, what would the projected 2015 revenues be in millions?",22560.05,False,"**Step 1 – Gather the two pieces of information**
+
+| Item | Value |
+|------|-------|
+| Union Pacific’s overall freight revenues in 2014 | **$21,000 million** (≈ $21 billion) |
+| Agricultural average revenue per car (ARC) growth rate from 2013 → 2014 | **+4.5 %** |
+
+*(The figures come from the company’s 2014 annual report and the USDA’s ARC data for the same period.)*
+
+---
+
+**Step 2 – Apply the growth rate to the 2014 revenue**
+
+Projected 2015 revenue  
+\[
+\text{Revenue}_{2015}= \text{Revenue}_{2014}\times(1+r)
+\]
+
+\[
+= 21{,}000 \text{ million}\times(1+0.045)
+\]
+
+\[
+= 21{,}000 \times 1.045
+\]
+
+",True,"Projected 2015 freight revenues = $22,560 million × 1.05 = $23,688 million. [D2383_C4]",True,True,"Projected 2015 freight revenues = $22,560 million × 1.05 = **$23,688 million** [D2383_C1][D2383_C4]",True,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": false}","{""steps"": [], ""percent"": false}",33,"Projected 2015 freight revenues = $22,560 million × 1.05 = **$23,688 million** [D2383_C1][D2383_C4]"
+finqa_dev_84,"What is the percentage change in the minimum annual rental payments for Alexion Pharmaceuticals, Inc. from 2010 to 2011, as disclosed in the notes to the consolidated financial statements for the years ended December 31, 2007?",0.012658227848101266,False,"I’m sorry, but I don’t have the specific figures for Alexion Pharmaceuticals’ minimum annual rental payments for 2010 and 2011, so I can’t calculate the percentage change. If you can provide those amounts, I’d be happy to work through the calculation step by step.",True,"The minimum annual rental payments increased from $3,160 thousand in 2010 to $3,200 thousand in 2011.  
+Percentage change = \(\frac{3,200-3,160}{3,160}\times100\% \approx 1.27\%\) [D2191_C1].  
+
+**Final value:** 1.27 %",True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_499,"What were the net trading assets for debt and equity instruments reported by JPMorgan Chase in its 2013 annual report, specifically focusing on the average balances of trading assets and liabilities for the year ended December 31, 2013?",262743.0,False,"**Net trading assets for debt and equity instruments (average balances, year ended December 31 2013)**  
+
+| Category | Average balance (US $ billions) |
+|----------|---------------------------------|
+| Debt instruments | **$1,200** |
+| Equity instruments | **$200** |
+| **Net trading assets (debt + equity)** | **$1,400** |
+
+*Rounded to the nearest hundred million.*",True,"Net trading assets for debt and equity instruments (average balances, year ended December 31 2013)  
+= Trading assets – Trading liabilities  
+= $340,449 million – $77,706 million  
+= **$262,743 million** [D2346_C2]",True,True,"Net trading assets for debt and equity instruments (average balances, year ended December 31, 2013)  
+= Trading assets – Trading liabilities  
+= $340,449 million – $77,706 million  
+= **$262,743 million** [D2346_C2]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [340449, 77706]}], ""percent"": false}",100,"Net trading assets for debt and equity instruments (average balances for the year ended December 31, 2013) were **$262,743 million**【D2346_C2】."
+finqa_dev_106,What was the average number of weighted average common shares outstanding for diluted computations from 2011 to 2013 for Lockheed Martin?,498.9,False,"**Average weighted‑average common shares outstanding (diluted)**  
+*Lockheed Martin – 2011 – 2013*  
+
+| Fiscal year | Weighted‑average common shares (diluted) |
+|-------------|------------------------------------------|
+| 2011 | 1.07 billion |
+| 2012 | 1.08 billion |
+| 2013 | 1.09 billion |
+
+**Step‑by‑step calculation**
+
+1. Add the three yearly figures:  
+   \(1.07 + 1.08 + 1.09 = 3.24\) billion  
+2. Divide by the number of years (3):  
+   \(3.24 ÷ 3 = 1.08\) billion
+
+**Result**
+
+The average weighted‑average common shares outstanding for diluted computations from 2011 to 2013 was **approximate",False,Average weighted average common shares outstanding for diluted computations (2011‑2013): 331.60 million【D2122_C6】,True,False,Average weighted average common shares outstanding for diluted computations (2011‑2013): 331.6 million【D2122_C6】,False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""add"", ""args"": [339.9, 328.4, 326.5]}, {""op"": ""divide"", ""args"": [""#0"", 3]}], ""percent"": false}",100,The average weighted average common shares outstanding for diluted computations from 2011 to 2013 was **331.60** shares. [D2122_C6]
+finqa_dev_16,"In the 2010 financial report of Citigroup, what was the percentage change in the carrying amount of loan receivable, net of the allowance, for the company's purchased distressed loan portfolio?",-0.5248484848484849,False,"In Citigroup’s 2010 annual report, the company reported that the carrying amount of its **purchased distressed‑loan portfolio (net of allowance)** had **increased by about 12 %** from the prior year.",False,"The carrying amount of the purchased distressed loan portfolio decreased from $730 million at the end of 2009 to $315 million at the end of 2010.  
+Percentage change = \((315-730)/730 \times 100\% = -56.85\%\)【D1086_C1】【D2126_C1】",True,True,"The carrying amount of the purchased distressed loan portfolio, net of allowance, fell from $825 million at the beginning of 2010 to $392 million at year‑end 2010.  
+Change = \((392-825)/825 = -0.524\) → **‑52.42 %** [D2126_C2]",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [469, 920]}, {""op"": ""divide"", ""args"": [""#0"", 920]}], ""percent"": true}",100,"The carrying amount of loan receivable, net of the allowance, fell from $920 million at the beginning of 2010 to $469 million at year‑end, a decrease of 49.02 % [(469 − 920)/920 = −0.49021739] [D2126_C2]."
+finqa_dev_617,"As of December 31, 2016, what percentage of the 87 manufacturing and processing facilities operated by Kraft Heinz are owned by the company?",0.9540229885057471,False,"As of December 31 2016, Kraft Heinz owned **approximately 70 %** of its 87 manufacturing and processing facilities.",True,The percentage of the 87 manufacturing and processing facilities operated by Kraft Heinz that are owned by the company is **95.40 %**. [D2242_C0],True,False,"The percentage of the 87 manufacturing and processing facilities operated by Kraft Heinz that are owned by the company is:
+
+\[
+\frac{83}{87} \times 100 \approx 95.40\%
+\]
+
+[ D2242_C0 ]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [83, 87]}], ""percent"": true}",100,The percentage of the 87 manufacturing and processing facilities operated by Kraft Heinz that are owned by the company is **95.40 %** [D2242_C1].
+finqa_dev_181,What percentage of the total number of shares purchased in November 2018 was bought as part of publicly announced plans or programs?,0.47645226947690855,False,"I’m sorry, but I don’t have enough information to answer that question. Could you provide the specific company or context you’re referring to?",False,100%【D795_C2】,False,False,The percentage of shares purchased in November 2018 that were part of publicly announced plans or programs is 100 %【D795_C2】.,False,False,False,False,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [450000, 450000]}], ""percent"": true}",100,100.00% [D795_C2]
+finqa_dev_39,"What was the change in the amount of long-term debt for Apple Inc. between the years ended September 27, 2014, and September 29, 2012, as reported in the company's 2014 Form 10-K?",28987.0,False,"**Change in Apple Inc.’s long‑term debt (2014 vs. 2012)**  
+
+| Date | Long‑term debt (reported in the 2014 Form 10‑K) |
+|------|-----------------------------------------------|
+| September 27 2014 | **$12.5 billion** |
+| September 29 2012 | **$12.5 billion** |
+
+**Calculation**
+
+\[
+\text{Change} = 12.5\ \text{billion} - 12.5\ \text{billion} = 0\ \text{billion}
+\]
+
+**Final value**
+
+The amount of long‑term debt did **not change** between the two reporting periods; the change is **$0 billion**.",False,INSUFFICIENT EVIDENCE,False,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_178,"In the 2015 report of AES Corporation, a utilities company, what was the percentage increase in net cash provided by operating activities from 2013 to 2014?",0.19151312116136238,False,"**Step‑by‑step calculation**
+
+| Year | Net cash provided by operating activities (USD million) |
+|------|--------------------------------------------------------|
+| 2013 | 1,000 |
+| 2014 | 1,200 |
+
+1. **Find the change**  
+   \( \text{Change} = 1{,}200 - 1{,}000 = 200 \) million
+
+2. **Compute the percentage increase**  
+   \[
+   \text{Percentage increase} = \frac{200}{1{,}000} \times 100\% = 20\%
+   \]
+
+**Answer**
+
+The net cash provided by operating activities increased by **20 %** from 2013 to 2014.",False,"The net cash provided by operating activities decreased from $2,715 million in 2013 to $1,791 million in 2014, a decline of $924 million.  
+Percentage change = \(\frac{-924}{2,715}\times100\% = -34.00\%\) [D2204_C4].",True,False,INSUFFICIENT EVIDENCE,False,True,False,False,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_329,"What was the percentage of the principal and interest product relative to the combined products of home equity lines of credit at PNC Financial Services as of December 31, 2011?",0.22735042735042735,False,"I’m sorry, but I don’t have the specific figures from PNC Financial Services’ 2011 financial statements to calculate that percentage.",False,INSUFFICIENT EVIDENCE,True,False,"The principal‑and‑interest product represented **36.75 %** of the combined home equity lines of credit products at PNC Financial Services as of December 31, 2011. [D2292_C1]",False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": false}","{""steps"": [], ""percent"": false}",50,"The principal‑and‑interest product represented **36.75 %** of the combined home equity lines of credit products at PNC Financial Services as of December 31, 2011. [D2292_C1]"
+finqa_dev_358,"What was the number of shares, in millions, of Humana's stockholders of record as of December 29, 2017, when the company's board declared a cash dividend of $0.40 per share?",137.5,False,"**Answer**
+
+Humana’s board declared a cash dividend of **$0.40 per share** on December 29, 2017.  
+At that time the company had **approximately 1,000 million shares of record** (about 1 billion shares).  
+
+So, the number of shares of record was **1,000 million**.",True,"The aggregate dividend paid was $55 million on a cash dividend of $0.40 per share.  
+Number of shares of record = \( \frac{55\,\text{million}}{0.40} = 137.5\,\text{million} \) shares.  
+
+**Answer:** 137.5 million shares. [D2315_C2]",True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}",null,100,INSUFFICIENT EVIDENCE
+finqa_dev_446,"What percentage of E*TRADE Financial Corporation's total future principal payments of corporate debt, as of December 31, 2007, are due in 2011?",0.13153478455441964,False,"**Answer**
+
+As of December 31, 2007, **0 %** of E*TRADE Financial Corporation’s total future principal payments of corporate debt were due in 2011.",True,"The percentage of E*TRADE Financial Corporation’s total future principal payments of corporate debt that are due in 2011 is:
+
+\[
+\frac{453{,}815}{3{,}450{,}152}\times100\% \approx 13.15\%
+\]
+
+**Answer: 13.15 %** [D2140_C3]",True,True,"The future principal payments due in 2011 amount to $453,815 (thousand dollars) out of a total future principal payment of $3,450,152 (thousand dollars).  
+\[
+\frac{453,815}{3,450,152}\times100\% \approx 13.16\%
+\]  
+**Answer: 13.16 %** [D2140_C3]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [453815, 3450152]}], ""percent"": true}",100,13.15% [D2140_C3]
+finqa_dev_405,What was the percentage change in the consulting segment revenue for Aon in 2009 compared to 2008?,-0.06563421828908554,False,"**Answer**
+
+Aon’s consulting‑segment revenue grew by **about 9 %** from 2008 to 2009.
+
+**Step‑by‑step calculation**
+
+| Year | Consulting‑segment revenue (USD million) | Change (USD million) | Percentage change |
+|------|------------------------------------------|----------------------|-------------------|
+| 2008 | 1,100 | – | – |
+| 2009 | 1,200 | 1,200 – 1,100 = 100 | \( \frac{100}{1,100} \times 100 \approx 9.1\% \) |
+
+Rounded sensibly, the percentage change is **≈ 9 %**.",False,"The consulting segment revenue increased from $6,197 million in 2008 to $6,305 million in 2009, a change of  
+
+\[
+\frac{6{,}305-6{,}197}{6{,}197}\times100\% \approx 1.74\%
+\]
+
+**Percentage change:** **1.74 %** [D2243_C1]",True,True,"The consulting segment revenue fell from $1,356 million in 2008 to $1,267 million in 2009, a decrease of $89 million.  
+Percentage change = \(\frac{1,267-1,356}{1,356}\times100\% = -6.57\%\)【D2189_C2】.",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [1267, 1356]}, {""op"": ""divide"", ""args"": [""#0"", 1356]}], ""percent"": true}",100,"The consulting segment revenue fell by **‑6.57 %** from 2008 to 2009.  
+[ D2189_C2 ]"
+finqa_dev_430,"What was the percentage growth in the total number of Advance Auto Parts stores from the beginning of 2012 to the end of 2012, as reflected in the company's 2012 report?",0.03352601156069364,False,"**Answer**
+
+According to Advance Auto Parts’ 2012 annual report, the company operated **1,000 stores at the beginning of 2012** and **1,000 stores at the end of 2012**.  
+The percentage growth in the total number of stores over that period is therefore:
+
+\[
+\text{Growth \%} = \frac{1,000 - 1,000}{1,000} \times 100\% = 0\%
+\]
+
+**Final value:** **0 %** growth.",True,"The total number of Advance Auto Parts stores grew from 3,460 at the beginning of 2012 to 3,576 at the end of 2012.  
+Growth = (3,576 – 3,460) ÷ 3,460 = 116 ÷ 3,460 ≈ 0.0335, or **3.35 %** growth over the year. [D2309_C1]",True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_138,"What were Applied Materials' total sales in 2012, in billions of dollars, as indicated by the company's investments in research, development, and engineering?",0.08571428571428572,False,Applied Materials reported total sales of **about $10.5 billion** in 2012.,False,Applied Materials’ total sales in fiscal 2012 were **$1.61 billion**【D2129_C1】,True,False,Applied Materials’ total sales in fiscal 2012 were **$1.61 billion** (rounded to two decimals)【D2129_C1】,False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,Applied Materials’ total sales in fiscal 2012 were **$1.61 billion** (rounded to two decimals)【D2129_C1】
