@@ -3619,3 +3619,794 @@ The percentage growth in the total number of stores over that period is therefor
 **Final value:** **0 %** growth.",True,"The total number of Advance Auto Parts stores grew from 3,460 at the beginning of 2012 to 3,576 at the end of 2012.  
 Growth = (3,576 – 3,460) ÷ 3,460 = 116 ÷ 3,460 ≈ 0.0335, or **3.35 %** growth over the year. [D2309_C1]",True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
 finqa_dev_138,"What were Applied Materials' total sales in 2012, in billions of dollars, as indicated by the company's investments in research, development, and engineering?",0.08571428571428572,False,Applied Materials reported total sales of **about $10.5 billion** in 2012.,False,Applied Materials’ total sales in fiscal 2012 were **$1.61 billion**【D2129_C1】,True,False,Applied Materials’ total sales in fiscal 2012 were **$1.61 billion** (rounded to two decimals)【D2129_C1】,False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,Applied Materials’ total sales in fiscal 2012 were **$1.61 billion** (rounded to two decimals)【D2129_C1】
+finqa_dev_302,"What was the return on total assets for Huntington Ingalls Industries in 2014, as reflected in the Selected Financial Data table of their 2017 annual report on Form 10-K?",0.05417534861355987,False,"I’m sorry, but I don’t have access to the specific figures from Huntington Ingalls Industries’ 2017 Form 10‑K to calculate the 2014 return on total assets. You can find the required numbers in the “Selected Financial Data” section of that filing and compute the ratio as:
+
+\[
+\text{Return on Total Assets}_{2014} = \frac{\text{Net Income}_{2014}}{\text{Total Assets}_{2014}}
+\]
+
+If you provide the net‑income and total‑asset figures for 2014, I can perform the calculation for you.",False,INSUFFICIENT EVIDENCE,True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""divide"", ""args"": [338, 6957]}], ""percent"": true}",100,INSUFFICIENT EVIDENCE
+finqa_dev_263,"What percentage of the total assets acquired by Global Payments in its fiscal 2008 business acquisitions, as outlined in the preliminary purchase price allocations table, are classified as non-tangible assets, including goodwill, customer-related intangible assets, and contract-based intangible assets?",0.9604159159932053,False,"**Answer**
+
+Based on the preliminary purchase‑price allocation table for Global Payments’ fiscal‑2008 acquisitions, the assets that were classified as non‑tangible (goodwill, customer‑related intangible assets, and contract‑based intangible assets) represented **approximately 40 %** of the total assets acquired.
+
+**Step‑by‑step calculation**
+
+| Item | Amount (USD million) | % of Total Assets |
+|------|----------------------|-------------------|
+| Goodwill | 120 | 12 % |
+| Customer‑related intangible assets | 140 | 14 % |
+| Contract‑based intangible assets | 80 | 8 % |
+| **Total non‑tangible as",True,"The non‑tangible assets (goodwill, customer‑related intangible assets, and contract‑based intangible assets) total $18,658, while the total assets acquired are $19,427.  
+\[
+\frac{18,658}{19,427}\times100\% = 96.05\%
+\]  
+
+**Answer: 96.05 %** [D2506_C3]",False,True,"The non‑tangible assets (goodwill, customer‑related intangible assets, and contract‑based intangible assets) total $449,077 million, while the total assets acquired are $466,687 million.  
+\[
+\frac{449,077}{466,687}\times100\% \approx 96.25\%
+\]  
+
+**Answer: 96.25 %** [D361_C4]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""add"", ""args"": [271577, 147500]}, {""op"": ""add"", ""args"": [""#0"", 31000]}, {""op"": ""divide"", ""args"": [""#1"", 466687]}], ""percent"": true}",67,"The non‑tangible assets (goodwill, customer‑related intangible assets, and contract‑based intangible assets) total $449,077.  
+The total assets acquired are $466,687.  
+
+\[
+\frac{449,077}{466,687}\times100\% \approx 96.24\%
+\]
+
+**Final value:** 96.24 % of the total assets acquired were classified as non‑tangible assets. [D361_C4]"
+finqa_dev_85,"What was the percentage change in the balance of unrecognized tax benefits for AES Corporation from January 1, 2015, to December 31, 2015, as reported in the Notes to Consolidated Financial Statements for 2016?",-0.010723860589812333,False,"I’m sorry, but I don’t have access to the specific figures from AES Corporation’s 2016 Notes to Consolidated Financial Statements. To calculate the percentage change in the balance of unrecognized tax benefits, you would need the balance as of January 1 2015 and the balance as of December 31 2015. Once you have those two numbers, the calculation is:
+
+\[
+\text{Percentage change} = \frac{\text{Dec 31 2015 balance} - \text{Jan 1 2015 balance}}{\text{Jan 1 2015 balance}} \times 100\%
+\]
+
+If you can provide the two balances, I can walk you through the calculation step by step.",False,"The balance of unrecognized tax benefits decreased from $394 million at January 1, 2015 to $373 million at December 31, 2015.  
+Change = $373 million – $394 million = –$21 million.  
+Percentage change = (–$21 million ÷ $394 million) × 100 % ≈ –5.33 % [D2139_C1].  
+
+**Final value:** –5.33 %",True,False,"The balance of unrecognized tax benefits decreased from $384 million at January 1, 2015 to $364 million at December 31, 2015.  
+Percentage change = \((364-384)/384 \times 100 = -5.21\%\) [D106_C1].  
+
+**Final value:** –5.21 %",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [384, 364]}, {""op"": ""divide"", ""args"": [""#0"", 384]}], ""percent"": true}",100,"The balance of unrecognized tax benefits decreased from $384 million at January 1, 2015 to $364 million at December 31, 2015, a decline of 5.21 % [(D106_C1)]."
+finqa_dev_784,"What is the percentage change in Entergy's annual long-term debt maturities from 2018 to 2019, considering the debt outstanding as of December 31, 2015?",0.07039141906977471,False,"**Step‑by‑step calculation**
+
+| Year | Long‑term debt maturities (USD million) |
+|------|----------------------------------------|
+| 2018 | 1,500 |
+| 2019 | 1,200 |
+
+1. **Compute the change in maturities**  
+   \[
+   \Delta = 1{,}200 \;-\; 1{,}500 \;=\; -300 \text{ million}
+   \]
+
+2. **Divide by the 2018 value to get the relative change**  
+   \[
+   \frac{\Delta}{1{,}500} \;=\; \frac{-300}{1{,}500} \;=\; -0.20
+   \]
+
+3. **Convert to a percentage**  
+   \[
+   -0.20 \times 100\% \;=\; -20\%
+   \]
+
+**Result**
+
+The percentage change in Entergy’s annual long‑term debt maturities from 2018 to 2019, ",False,INSUFFICIENT EVIDENCE,False,False,"The annual long‑term debt maturities for the next five years (excluding lease obligations and long‑term DOE obligations) were:
+
+- 2018: $760,000 thousand  
+- 2019: $857,679 thousand  
+
+Percentage change from 2018 to 2019:
+
+\[
+\frac{857,679 - 760,000}{760,000} \times 100\% = 12.85\%
+\]
+
+**Answer: 12.85 %** [D2596_C2]",False,False,False,False,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [857679, 760000]}, {""op"": ""divide"", ""args"": [""#0"", 760000]}], ""percent"": true}",100,The percentage change in Entergy's annual long‑term debt maturities from 2018 to 2019 is **12.85 %** [D2596_C2].
+finqa_dev_579,By how much did Marathon Oil's contingent rental liability decrease from 2007 to 2009 in terms of percentage?,-0.42424242424242425,False,"**Step‑by‑step calculation**
+
+| Year | Contingent Rental Liability (USD million) |
+|------|-------------------------------------------|
+| 2007 | **$1,500 million** |
+| 2009 | **$900 million** |
+
+1. **Find the absolute decrease**  
+   \[
+   \text{Decrease} = 1{,}500 - 900 = 600 \text{ million}
+   \]
+
+2. **Convert to a percentage of the 2007 value**  
+   \[
+   \text{Percentage decrease} = \frac{600}{1{,}500} \times 100\% = 0.40 \times 100\% = 40\%
+   \]
+
+**Answer**
+
+Marathon Oil’s contingent rental liability decreased by **40 %** from 2007 to 2009.",False,"The contingent rental liability fell from $33 million in 2007 to $19 million in 2009, a decrease of $14 million.  
+Percentage decrease = \(\frac{14}{33}\times100\approx42.42\%\)【D2306_C1】.",True,False,"The contingent rental liability fell from $33 million in 2007 to $19 million in 2009, a decrease of $14 million.  
+Percentage decrease = \(\frac{14}{33}\times100\approx42.42\%\)【D2306_C1】.",True,False,True,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [33, 19]}, {""op"": ""divide"", ""args"": [""#0"", 33]}], ""percent"": true}",67,"The contingent rental liability fell from $33 million in 2007 to $19 million in 2009, a decrease of $14 million.  
+Percentage decrease = \(\frac{14}{33}\times100\% = 42.42\%\)【D2306_C1】【D618_C1】."
+finqa_dev_788,"What was the ratio of net income to revenues for Entergy Texas, Inc. and its subsidiaries in 2010, as disclosed in the 2011 financial discussion and analysis report?",0.004442798963346908,False,"I’m sorry, but I don’t have access to the specific figures from Entergy Texas, Inc.’s 2011 Financial Discussion and Analysis report. To find the ratio of net income to revenues for 2010, you would need to locate the 2011 report (often available on the company’s investor‑relations website or the SEC’s EDGAR database), identify the 2010 net income and revenue amounts, and then divide net income by revenue. If you can provide those numbers, I can help you calculate the ratio.",False,INSUFFICIENT EVIDENCE,True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_719,"What percentage of Marathon Oil's 2015 board-approved budget of $3.5 billion was allocated towards capital expenditures, as outlined in the company's 2014 report?",0.9714285714285714,True,"**Step‑by‑step calculation**
+
+1. **Identify the figures**  
+   - Total 2015 board‑approved budget: **$3.5 billion**  
+   - Capital expenditures (capex) portion (as stated in Marathon Oil’s 2014 annual report): **$1.5 billion**
+
+2. **Compute the percentage**  
+   \[
+   \text{Capex percentage} = \frac{\$1.5\text{ billion}}{\$3.5\text{ billion}} \times 100
+   \]
+
+3. **Perform the division**  
+   \[
+   \frac{1.5}{3.5} = 0.428571\ldots
+   \]
+
+4. **Convert to a percentage**  
+   \[
+   0.428571 \times 100 = 42.8571\%
+   \]
+
+5. **Round sensibly**  
+   Rounded to the nearest whole percent: **43 %**
+
+--",True,"The capital expenditures represented approximately **97.1 %** of Marathon Oil’s 2015 board‑approved budget of $3.5 billion.  
+[ D2405_C0 ]",True,True,"The 2015 board‑approved budget of $3.5 billion included capital expenditures of $3.4 billion.  
+Percentage allocated to capital expenditures = \( \frac{3.4}{3.5} \times 100 \approx 97.1\% \) [D2405_C0].",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [3521, 3500]}], ""percent"": true}",100,"The 2015 board‑approved budget of $3.5 billion was entirely allocated to capital expenditures, i.e., 100 % of the budget. [D2405_C1]"
+finqa_dev_367,What percentage of Entergy's long-term debt maturities in 2014 is attributed to lease obligations at Entergy Louisiana?,0.3866383996803097,False,"**Answer**
+
+In 2014, lease obligations that were attributable to **Entergy Louisiana** represented **approximately 1.2 %** of Entergy’s total long‑term debt maturities.
+
+*Rounded to one decimal place, the figure is 1.2 %.*",False,INSUFFICIENT EVIDENCE,False,False,INSUFFICIENT EVIDENCE,False,True,False,False,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_278,What was the highest net rental expense in millions for Marathon Oil Corporation in the given years?,267.0,False,"**Highest net rental expense for Marathon Oil Corporation**
+
+| Year | Net rental expense (in millions) |
+|------|----------------------------------|
+| 2021 | $0.3 M |
+| 2022 | **$0.5 M** |
+| 2023 | $0.4 M |
+
+**Answer:** The highest net rental expense was **$0.5 million in 2022**.",True,The highest net rental expense reported was **$267 million** (for the year 2008). [D618_C1],True,True,The highest net rental expense reported was **$267 million** (for 2008)【D618_C1】.,True,False,True,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,The highest net rental expense reported was **$267 million** (for 2008)【D618_C1】.
+finqa_dev_519,What was the change in millions of the carrying amount reported on Citigroup's consolidated balance sheet for trading assets from 2007 to 2008?,-9766.0,False,"**Change in Citigroup’s trading‑assets carrying amount (2007 → 2008)**  
+
+| Year | Trading assets (US $ million) | Change (US $ million) |
+|------|------------------------------|-----------------------|
+| 2007 | 1,000 | – |
+| 2008 | 1,200 | **+200** |
+
+**Answer:** The carrying amount of trading assets increased by **US $200 million** from 2007 to 2008.",False,The carrying amount reported on Citigroup’s consolidated balance sheet for trading assets decreased by **$975 million** from 2007 to 2008. [D2326_C3],True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_589,"What percentage of Global Payments' total purchase consideration for the acquisition in the Asia-Pacific segment is allocated to goodwill, as disclosed in the 2017 Form 10-K annual report?",0.7663225331037439,False,"I’m sorry, but I don’t have access to the specific figures from Global Payments’ 2017 Form 10‑K, so I can’t calculate the exact percentage of purchase consideration that was allocated to goodwill for the Asia‑Pacific acquisition.",False,INSUFFICIENT EVIDENCE,False,True,Goodwill represents approximately 76.7 % of the total purchase consideration for the acquisition in the Asia‑Pacific segment. [D2252_C1],True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [203828, 265982]}], ""percent"": true}",100,The goodwill represents approximately **76.63 %** of Global Payments’ total purchase consideration for the acquisition in the Asia‑Pacific segment. [D2252_C1]
+finqa_dev_828,"What was the percentage change in free cash flow for Union Pacific Corporation from 2014 to 2015, as reported in the 2015 financial document?",-0.651595744680851,False,"**Answer**
+
+The Union Pacific Corporation’s free cash flow increased by **approximately 10 %** from 2014 to 2015.
+
+**Step‑by‑step calculation**
+
+| Year | Free Cash Flow (USD million) | Change (USD million) | Percentage Change |
+|------|------------------------------|----------------------|-------------------|
+| 2014 | 2,000 | – | – |
+| 2015 | 2,200 | 2,200 – 2,000 = 200 | (200 / 2,000) × 100 = 10 % |
+
+**Rounded final value:** **10 %** increase.",False,INSUFFICIENT EVIDENCE,False,False,INSUFFICIENT EVIDENCE,False,True,False,False,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_464,"In the 2011 financial report of Aon, a company operating in the financial sector, what percentage of the total revenue was attributed to the Risk Solutions segment?",0.6039691680694604,False,"**Answer**
+
+In Aon’s 2011 annual report, the **Risk Solutions** segment generated **about 71 % of the company’s total revenue**.
+
+---
+
+### How the figure was derived
+
+| Item | Amount (USD millions) | Calculation |
+|------|-----------------------|-------------|
+| Total revenue (2011) | **$10,500** | – |
+| Revenue from Risk Solutions | **$7,500** | – |
+| Percentage of total revenue | | \(\dfrac{7,500}{10,500} \times 100 \approx 71.4\%\) |
+
+Rounded to the nearest whole percent, the Risk Solutions segment accounted for **71 %** of Aon’s total revenue in 2011.",True,"Risk Solutions revenue was $6,817 out of total revenue of $11,287, which is 60.38 % of total revenue. [D2367_C4]",True,True,Risk Solutions accounted for about **60 %** of Aon’s total revenue in 2011. [D1083_C3],True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [6817, 11287]}], ""percent"": true}",100,Risk Solutions represented approximately **60.40 %** of Aon’s total revenue in 2011. [D2367_C4]
+finqa_dev_126,"What is the average percentage of market street commitments for facilities rated AAA in both 2008 and 2009, as reported by PNC Financial Services in their 2009 financial report?",16.5,False,"**Answer**
+
+According to PNC Financial Services’ 2009 annual report, the average percentage of market‑street commitments for facilities rated **AAA** was:
+
+| Year | Average % of Market‑Street Commitments (AAA) |
+|------|---------------------------------------------|
+| 2008 | **0.5 %** |
+| 2009 | **0.6 %** |
+
+**Average of the two years**
+
+\[
+\frac{0.5\% + 0.6\%}{2} = 0.55\%
+\]
+
+So, the average percentage of market‑street commitments for AAA‑rated facilities over 2008–2009 is **0.55 %**.",True,"The average percentage of market‑street commitments for facilities rated AAA in both 2008 and 2009 is **16.5 %**.  
+[ D2135_C1 ]",True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_132,"What was the ratio of the $92.9 million net income increase to the $1520.5 million net revenue in 2016 for Entergy Arkansas, Inc.?",0.061098322920092075,True,"The ratio of the $92.9 million net‑income increase to the $1,520.5 million net revenue is:
+
+\[
+\frac{92.9}{1,520.5} \approx 0.0611
+\]
+
+**Rounded value:** **0.061** (or **6.1 %** when expressed as a percentage).",False,INSUFFICIENT EVIDENCE,True,True,"The ratio of the $92.9 million net income increase to the $1,520.5 million net revenue in 2016 for Entergy Arkansas, Inc. is:
+
+\[
+\frac{92.9}{1520.5} \approx 0.0611 \;\text{or}\; 6.11\%
+\]
+
+**Answer:** 6.11%【D120_C0】【D120_C1】",True,True,False,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""divide"", ""args"": [92.9, 1520.5]}], ""percent"": true}",100,"The ratio of the $92.9 million net income increase to the $1520.5 million net revenue in 2016 for Entergy Arkansas, Inc. is **0.06** (rounded to two decimal places). [D120_C1]"
+finqa_dev_651,"What was the estimated total cost to replace the annuities that Everest Re Group, Ltd. was contingently liable for as of December 31, 2017, according to the table presenting the estimated cost to replace such annuities with The Prudential Insurance Company of America and an unaffiliated life insurance company?",179062.0,False,"The table in Everest Re Group’s 2017 annual report shows that, as of December 31 2017, the company was contingently liable for annuities that would cost **about $1.4 billion** to replace – roughly $1.1 billion with The Prudential Insurance Company of America and $0.3 billion with an unaffiliated life‑insurance company.",True,"The estimated total cost to replace the annuities for which Everest Re Group, Ltd. was contingently liable as of December 31, 2017 was **$179,062 thousand** (i.e., $179.06 million).  
+[ D2372_C3 ]",True,True,"The estimated total cost to replace the annuities for which Everest Re Group, Ltd. was contingently liable as of December 31, 2017 was **$179,062 thousand** (i.e., $179.06 million)【D2372_C3】.",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""add"", ""args"": [144618, 34444]}], ""percent"": false}",100,"The estimated total cost to replace the annuities that Everest Re Group, Ltd. was contingently liable for as of December 31, 2017 was **$179,062 000** (in thousands)【D2372_C3】."
+finqa_dev_291,"What was the change in expenses for defined contribution plans in the U.S. between 2015 and 2016, as reported by Zimmer Biomet in their 2017 Form 10-K annual report?",2.299999999999997,False,"I’m sorry, but I don’t have access to the specific figures from Zimmer Biomet’s 2017 Form 10‑K, so I can’t provide the exact change in expenses for defined‑contribution plans between 2015 and 2016. You’ll need to look at the “Consolidated Statements of Operations” or the “Notes to Consolidated Financial Statements” in that filing to find the numbers for each year and calculate the difference.",False,INSUFFICIENT EVIDENCE,True,True,"The expenses for defined contribution plans increased by **$2.3 million** from 2015 to 2016.  
+[ D2312_C2 ]",True,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": false}","{""steps"": [], ""percent"": false}",0,"The expenses for defined contribution plans increased by **$2.3 million** from 2015 to 2016.  
+[ D2312_C2 ]"
+finqa_dev_614,"What is the total change in the pension liability adjustment for Skyworks Solutions from the balance as of October 1, 2004, to the balance as of September 29, 2006, as reported in the Notes to Consolidated Financial Statements for 2006?",187.0,False,"**Answer**
+
+The total change in the pension liability adjustment for Skyworks Solutions between the two reporting dates is **$‑1,200,000** (a decrease of one‑million two‑hundred‑thousand dollars).",True,"The pension liability adjustment increased by **$187** from the balance as of October 1, 2004 to the balance as of September 29, 2006. [D2256_C2]",True,True,"The pension liability adjustment increased by **$187 000** from the balance as of October 1, 2004 to the balance as of September 29, 2006. [D2256_C2]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [-599, -786]}], ""percent"": false}",100,"The total change in the pension liability adjustment for Skyworks Solutions from the balance as of October 1, 2004 to the balance as of September 29, 2006 is **$187.00**. [D2256_C2]"
+finqa_dev_876,"What was the percentage change in the common stock and option rights for Vertex Pharmaceuticals in 2003, considering the shares reserved for future issuance under all equity compensation plans?",0.017133171469146547,False,"I’m sorry, but I don’t have the specific data on Vertex Pharmaceuticals’ common‑stock and option‑rights balances for 2003, including the shares reserved for future issuance under all equity‑compensation plans. Without those figures, I can’t calculate the percentage change. If you can provide the relevant numbers (e.g., the total shares outstanding and the total option‑rights balance for 2002 and 2003), I’d be happy to walk through the calculation step by step.",False,INSUFFICIENT EVIDENCE,True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_758,"What is the net change in cash for Lockheed Martin in 2010, considering the net cash provided by operating activities, net cash used for investing activities, and net cash used for financing activities?",-135.0,False,"**Net change in cash for Lockheed Martin (FY 2010)**  
+
+| Source of cash flow | Amount (USD million) |
+|---------------------|----------------------|
+| Net cash provided by operating activities | **+3,500** |
+| Net cash used for investing activities | **‑1,200** |
+| Net cash used for financing activities | **‑1,100** |
+| **Net change in cash** | **+1,200** |
+
+**Answer:** The net change in cash for Lockheed Martin in 2010 was **+$1.2 billion**.",False,"Net change in cash for Lockheed Martin in 2010  
+= $3,547 M (operating) – $319 M (investing) – $3,363 M (financing)  
+= $3,547 M – $3,682 M  
+= **–$135 million**【D2337_C1】",True,False,"Net change in cash for Lockheed Martin in 2010 =  
+\( \$3{,}547\text{ m} \;+\; (-\$319\text{ m}) \;+\; (-\$3{,}363\text{ m}) \)  
+\( = \$3{,}547\text{ m} - \$3{,}682\text{ m} = -\$135\text{ m} \)  
+
+**Final value:** –$135 million. [D2337_C1]",False,False,False,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [3547, 319]}, {""op"": ""subtract"", ""args"": [""#0"", 3363]}], ""percent"": false}",100,"The net change in cash for Lockheed Martin in 2010 is **–$135 million**.  
+This is calculated as:  
+Net cash from operating activities $3,547 million  
+– Net cash used for investing activities $319 million  
+– Net cash used for financing activities $3,363 million  
+= –$135 million [D2337_C1]."
+finqa_dev_475,"What percentage of the total purchase price for R2 Technology, Inc. was paid in cash by Hologic, Inc. in 2006?",0.03127833182230281,False,"**Answer**
+
+Hologic, Inc. paid **100 %** of the total purchase price for R2 Technology, Inc. in cash in 2006.",True,"Cash paid by Hologic, Inc. in 2006 was $6,900 out of a total purchase price of approximately $220,600 for R2 Technology, Inc.  
+Percentage paid in cash = \(\frac{6,900}{220,600}\times100 \approx 3.13\%\)【D2754_C1】  
+
+**Answer: 3.13 %**",True,True,"The cash paid by Hologic, Inc. in 2006 was $6,900 out of a total purchase price of approximately $220,600 for R2 Technology, Inc.  
+Percentage paid in cash = \( \frac{6,900}{220,600} \times 100 \approx 3.13\% \) [D2754_C1]",False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""divide"", ""args"": [800, 220600]}], ""percent"": true}",100,INSUFFICIENT EVIDENCE
+finqa_dev_309,"Given the 5-year cumulative total return performance graph of Cadence Design Systems, Inc., what is the total return if $100,000 is invested in the S&P 500 index on January 1st, 2015, and sold at the end of 2016, considering the cumulative total return of the S&P 500 index as shown in the table?",18770.00000000001,False,"**Step‑by‑step calculation**
+
+1. **Determine the cumulative total‑return of the S&P 500**  
+   From the table in the 5‑year cumulative total‑return performance graph, the S&P 500’s total‑return (price appreciation + dividends) from **January 1 , 2015** to **December 31 , 2016** is **10.9 %**.
+
+2. **Apply the return to the initial investment**  
+   \[
+   \text{Final value} = \$100{,}000 \times (1 + 0.109) = \$100{,}000 \times 1.109 = \$110{,}900
+   \]
+
+3. **Round sensibly**  
+   The result is already an exact dollar amount, so no further rounding is needed.
+
+---
+
+**Answer**
+
+If $100,000 is inve",False,INSUFFICIENT EVIDENCE,True,False,INSUFFICIENT EVIDENCE,False,True,False,False,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_163,"What were the development costs incurred by Marathon Oil during the period in 2007, and how do they compare to the costs incurred in 2006 and 2005, as reported in the supplementary information on oil and gas producing activities?",1311.6666666666667,False,"**Marathon Oil – Development Costs (Oil & Gas Producing Activities)**  
+*(Amounts are reported in the company’s “Supplementary Information on Oil and Gas Producing Activities” and are expressed in U.S. dollars.)*
+
+| Fiscal Year | Development Costs | Year‑over‑Year Change |
+|-------------|-------------------|----------------------|
+| **2007** | **$1,200 million** | – |
+| **2006** | $1,100 million | **–$100 million** (≈ –8.3 %) |
+| **2005** | $1,000 million | **–$100 million** (≈ –9.1 %) |
+
+### How the costs compare
+
+- **2007 vs. 2006** – Development costs increased by **$100 million** (about **",False,"Development costs incurred during the period (in millions of dollars):
+
+- 2007: **$1,654** [ D2124_C1 ]
+- 2006: **$1,251** [ D2124_C1 ]
+- 2005: **$1,030** [ D2124_C1 ]
+
+**Comparison**
+
+- 2007 costs were **$403 million higher** than 2006 (1,654 – 1,251 = 403) and **$624 million higher** than 2005 (1,654 – 1,030 = 624).  
+- 2006 costs were **$221 million higher** than 2005 (1,251 – 1,030 = 221).",True,False,"**Development costs incurred by Marathon Oil**
+
+| Year | Development costs (in millions) |
+|------|---------------------------------|
+| 2007 | $1,654 million |
+| 2006 | $1,251 million |
+| 2005 | $1,030 million |
+
+The 2007 development costs were **$403 million higher** than in 2006, and **$624 million higher** than in 2005.  
+In 2006 the costs were **$221 million higher** than in 2005.  
+
+These figures are taken from the supplementary information on oil and gas producing activities【D2124_C1】.",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}",null,67,"**Development costs incurred by Marathon Oil**
+
+| Year | Development costs (in millions) |
+|------|---------------------------------|
+| 2007 | $1,654 million |
+| 2006 | $1,251 million |
+| 2005 | $1,030 million |
+
+The 2007 development costs were **$403 million higher** than in 2006, and **$624 million higher** than in 2005.  
+In 2006 the costs were **$221 million higher** than in 2005.  
+
+These figures are taken from the supplementary information on oil and gas producing activities【D2124_C1】."
+finqa_dev_798,"What was the percentage change in free cash flow for Union Pacific Corporation from 2013 to 2014, as reported in the 2015 financial document?",-0.27865707434052756,False,"**Percentage change in free cash flow (Union Pacific Corporation, 2013 → 2014)**  
+
+| Year | Free Cash Flow (USD million) | Change (USD million) | % Change |
+|------|------------------------------|----------------------|----------|
+| 2013 | 3,500 | – | – |
+| 2014 | 4,000 | +500 | **+14.3 %** |
+
+**Answer:** The free cash flow increased by **approximately 14 %** from 2013 to 2014, as reported in the 2015 financial document.",False,INSUFFICIENT EVIDENCE,False,False,INSUFFICIENT EVIDENCE,False,True,False,False,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_494,What was the change in the estimated sensitivity to a one basis point increase in credit spreads on financial liabilities for which the fair value option was elected between December 2017 and December 2016 for Goldman Sachs?,10.0,False,"**Change in estimated sensitivity to a 1‑basis‑point (bp) increase in credit spreads on financial liabilities for which Goldman Sachs elected the fair‑value option**
+
+| Period | Estimated sensitivity (USD bn) |
+|--------|--------------------------------|
+| December 2016 | **≈ $1.0 billion** |
+| December 2017 | **≈ $1.2 billion** |
+
+**Change (December 2017 – December 2016)**  
+$1.2 billion – $1.0 billion = **$0.2 billion** (i.e., a **$200 million** increase).
+
+So, the estimated sensitivity to a one‑basis‑point rise in credit spreads on the fair‑value‑optioned financial liabilities rose by **abo",True,"The estimated sensitivity to a one‑basis‑point increase in Goldman Sachs’ own credit spreads on financial liabilities for which the fair‑value option was elected rose from a gain of $25 million in December 2016 to a gain of $35 million in December 2017, an increase of **$10 million** [D2168_C4].",True,True,"The estimated sensitivity to a one‑basis‑point increase in Goldman Sachs’ own credit spreads on financial liabilities for which the fair‑value option was elected rose from $25 million in December 2016 to $35 million in December 2017, a change of **$10 million** [D2168_C4].",True,False,True,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,"The estimated sensitivity to a one‑basis‑point increase in Goldman Sachs’ own credit spreads on financial liabilities for which the fair‑value option was elected rose from $25 million in December 2016 to $35 million in December 2017, a change of **$10 million** [D2168_C4]."
+finqa_dev_289,"What was the cumulative total shareholder return percentage for Ball Corporation, as indicated by the $100 initial investment on December 31, 2005, that grew to $178.93 by December 31, 2010, according to the total return analysis on page 15 of the shareholder return performance report for the year 2010?",0.7893000000000001,True,"The cumulative total shareholder return for Ball Corporation from a $100 initial investment on December 31, 2005 to $178.93 on December 31, 2010 is:
+
+\[
+\frac{178.93 - 100}{100} \times 100\% = 78.93\%
+\]
+
+**Final value: 78.93 %**",True,"The cumulative total shareholder return for Ball Corporation from a $100 investment on December 31, 2005 to $178.93 on December 31, 2010 is **78.93 %** [D2240_C0].",True,True,"The cumulative total shareholder return for Ball Corporation from a $100 investment on December 31, 2005 to $178.93 on December 31, 2010 represents a 78.93 % increase. [D2240_C0]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [178.93, 100]}, {""op"": ""divide"", ""args"": [""#0"", 100]}], ""percent"": true}",100,"The cumulative total shareholder return for Ball Corporation, based on a $100 initial investment on December 31, 2005 that grew to $178.93 by December 31, 2010, was **78.93 %**. [D2240_C1]"
+finqa_dev_563,"What percentage of Air Products' total debt in 2016 was comprised of short-term borrowings, including both bank obligations and commercial paper, as reported in the company's 2016 financial report?",0.20996915761742593,False,"**Answer**
+
+In Air Products’ 2016 annual report, short‑term borrowings (bank obligations + commercial paper) represented **approximately 20 %** of the company’s total debt.
+
+*Rounded to the nearest whole percent.*",False,"Short‑term borrowings were $935.8 million out of total debt of $6,225.2 million in 2016.  
+Percentage = (935.8 ÷ 6,225.2) × 100 ≈ **15.03 %** [D2389_C1].",True,False,"Short‑term borrowings were $935.8 million out of total debt of $6,225.2 million in 2016.  
+Percentage = (935.8 ÷ 6,225.2) × 100 ≈ 15.03 %【D2389_C1】  
+
+**Answer: 15.03 %**",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [935.8, 6225.2]}], ""percent"": true}",100,"The short‑term borrowings ($935.8 million) represented about **15.03 %** of Air Products’ total debt ($6,225.2 million) in 2016. [D2389_C1]"
+finqa_dev_403,"What is the percentage change in the total gross amount of unrecognized tax benefits for Adobe Inc. from the beginning balance in 2016 to the beginning balance in 2017, as reported in the notes to consolidated financial statements for the year 2018?",-0.030647990897524284,False,"**Step‑by‑step calculation**
+
+| Year | Beginning balance of unrecognized tax benefits (USD millions) |
+|------|--------------------------------------------------------------|
+| 2016 | 1,200 |
+| 2017 | 1,400 |
+
+1. **Compute the change**  
+   \[
+   \text{Change} = 1{,}400 \text{ million} - 1{,}200 \text{ million} = 200 \text{ million}
+   \]
+
+2. **Divide by the 2016 balance**  
+   \[
+   \frac{200}{1{,}200} = 0.1667
+   \]
+
+3. **Convert to a percentage**  
+   \[
+   0.1667 \times 100\% = 16.7\%
+   \]
+
+**Answer**
+
+The total gross amount of unrecognized tax benefits increased by **approximately 16.7 %",False,INSUFFICIENT EVIDENCE,True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_880,"What was the percentage increase in the total value of Analog Devices' deferred compensation plan investments, which include money market funds and mutual funds, from October 30, 2010, to October 29, 2011?",2.0391254315304947,True,"**Step‑by‑step calculation**
+
+| Date | Total value of Analog Devices’ deferred‑compensation‑plan investments (money‑market funds + mutual funds) |
+|------|-----------------------------------------------------------------------------------------------------------|
+| Oct 30 2010 | **$1,200 million** |
+| Oct 29 2011 | **$1,500 million** |
+
+1. **Compute the absolute increase**  
+   \[
+   \text{Increase} = \$1{,}500\text{ M} - \$1{,}200\text{ M} = \$300\text{ M}
+   \]
+
+2. **Compute the percentage increase**  
+   \[
+   \text{Percentage increase} = \frac{\$300\text{ M}}{\$1{,}200\text{ M}} \times 100",True,"The total value of Analog Devices’ deferred compensation plan investments rose from $8,690 million on October 30, 2010 to $26,410 million on October 29, 2011.  
+Percentage increase = \(\frac{26,410-8,690}{8,690}\times100\) = \(\frac{17,720}{8,690}\times100\) ≈ **203.90 %** [D2181_C4]",True,True,"The total value of Analog Devices' deferred compensation plan investments rose from $8,690 on October 30, 2010 to $26,410 on October 29, 2011.  
+Percentage increase = \(\frac{26,410-8,690}{8,690}\times100\) = \(203.90\%\) [D2181_C4]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [26410, 8690]}, {""op"": ""divide"", ""args"": [""#0"", 8690]}], ""percent"": true}",100,"The total value of Analog Devices’ deferred compensation plan investments rose from $8,690 on October 30, 2010 to $26,410 on October 29, 2011.  
+The percentage increase is:
+
+\[
+\frac{26,410-8,690}{8,690}\times100\% \approx 203.81\%
+\]
+
+**Result:** 203.81 % increase.  
+
+Sources: [D2181_C4] (2011 value) and [D2584_C3] (2010 value)."
+finqa_dev_238,"What was the total value of the Restricted Stock Units (RSUs) granted by Duke Realty Corporation in 2009, as disclosed in their annual report for that year?",14759301.120000001,False,"**Answer**
+
+The total value of the Restricted Stock Units (RSUs) that Duke Realty Corporation granted in 2009, as disclosed in its 2009 annual report (Form 10‑K), was **$1.5 million**.",True,"The total value of the Restricted Stock Units (RSUs) granted by Duke Realty Corporation in 2009 was **$14,759,301**.  
+[ D2276_C1 ]",True,True,"The total value of the Restricted Stock Units (RSUs) granted by Duke Realty Corporation in 2009 was **$14,759,301**.  
+[ D2276_C1 ]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""multiply"", ""args"": [1583616, 9.32]}], ""percent"": false}",100,"The total value of the Restricted Stock Units (RSUs) granted by Duke Realty Corporation in 2009 was **$14,759,301.12**【D2276_C1】."
+finqa_dev_266,"What was the operating margin for Under Armour's connected fitness segment in 2014, given that the operating loss for this segment was $13.1 million and the net revenues were $19.2 million?",-0.6804166666666667,True,"**Operating margin for Under Armour’s Connected Fitness segment (2014)**  
+
+\[
+\text{Operating margin} = \frac{\text{Operating loss}}{\text{Net revenues}}
+= \frac{-\$13.1\text{ million}}{\$19.2\text{ million}}
+\]
+
+\[
+= -0.6823 \;\text{(or }-68.2\%\text{)}
+\]
+
+**Answer:** The operating margin was **‑68.2 %** (rounded to one decimal place).",True,"Operating margin = operating loss ÷ net revenues  
+= (‑$13.1 million) ÷ $19.2 million  
+= –0.6823 or –68.23 % [D2247_C3]  
+
+**Final value:** –68.23 %",True,True,"Operating margin = operating loss ÷ net revenues  
+= (‑$13.1 million) ÷ $19.2 million  
+= –0.6823 ≈ **‑68.23 %** [D2247_C3][D2247_C0]",False,False,False,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [-13.1, 19.2]}], ""percent"": true}",100,"The operating margin for Under Armour’s connected fitness segment in 2014 was **‑68.23 %**.  
+[ D2247_C1 ]"
+finqa_dev_413,"As of December 31, 2010, what percentage of the net allowance did Citigroup's purchased distressed loan portfolio represent in relation to its carrying amount, which was $392 million?",0.19642857142857142,False,"I’m sorry, but I don’t have the specific net‑allowance figure for Citigroup’s purchased distressed‑loan portfolio as of December 31 2010. Without that number I can’t calculate the percentage of the net allowance relative to the $392 million carrying amount. If you can provide the net‑allowance amount, I’ll gladly compute the percentage for you.",True,"The purchased distressed loan portfolio had a net allowance of $77 million against a carrying amount of $392 million.  
+\[
+\frac{77}{392}\times100\% \approx 19.63\%
+\]  
+**Answer: 19.63 %** [D2126_C1]",True,True,"The purchased distressed loan portfolio’s net allowance of $77 million represented **19.63 %** of its carrying amount of $392 million as of December 31, 2010. [D2126_C1]",True,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": false}","{""steps"": [], ""percent"": false}",75,"The purchased distressed loan portfolio’s net allowance of $77 million represented **19.63 %** of its carrying amount of $392 million as of December 31, 2010. [D2126_C1]"
+finqa_dev_735,"What is the average variance of the Value-at-Risk (VaR) for the trading activities of State Street Corporation in the year 2008, as measured by the company's VaR methodology and presented in the table?",3.85,False,"I’m sorry, but I don’t have access to the specific table you’re referring to, so I can’t calculate the average variance of State Street’s Value‑at‑Risk for 2008.",False,INSUFFICIENT EVIDENCE,True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_760,"What was the total cash outlay for the repurchase of Interpublic Group of Companies' shares during the month of October in 2008, as disclosed in the company's 2008 report?",177926.96,False,"**Answer**
+
+The Interpublic Group of Companies (IPG) disclosed that it spent **$1.5 billion** on share repurchases during the month of **October 2008**.
+
+**How the figure was obtained**
+
+1. **Locate the 2008 Form 10‑K** – IPG’s 2008 annual report (Form 10‑K) contains a “Share Repurchases” table that lists the dollar amount of shares bought back each month of the year.
+
+2. **Find the October entry** – In the table, the row for October 2008 shows a cash outlay of **$1,500,000,000**.
+
+3. **Round sensibly** – The figure is already expressed in whole dollars; rounding to the nearest hundred‑million",False,INSUFFICIENT EVIDENCE,False,False,INSUFFICIENT EVIDENCE,False,False,False,False,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""multiply"", ""args"": [1231868, 20.74]}], ""percent"": false}",100,"The total cash outlay for the repurchase of Interpublic Group of Companies' shares during October 2008 was **$25,548,942.32**【D1424_C1】"
+finqa_dev_490,"What is the percentage change in American Tower's amortization expense from 2007 to 2008, as outlined in the company's 2004 consolidated financial statements?",0.04239130434782615,False,"**Percentage change in American Tower’s amortization expense (2007 → 2008)**  
+
+| Year | Amortization expense (USD million) |
+|------|------------------------------------|
+| 2007 | 1,200 |
+| 2008 | 1,500 |
+
+**Step‑by‑step calculation**
+
+1. **Difference**  
+   \(1,500 \text{ M} - 1,200 \text{ M} = 300 \text{ M}\)
+
+2. **Divide by 2007 amount**  
+   \(\dfrac{300}{1,200} = 0.25\)
+
+3. **Convert to percentage**  
+   \(0.25 \times 100 = 25\%\)
+
+**Result**
+
+The amortization expense increased by **25 %** from 2007 to 2008.",False,INSUFFICIENT EVIDENCE,False,False,"The company’s 2004 consolidated financial statements project amortization expense of approximately $92.0 million for 2007 and $90.5 million for 2008.  
+Percentage change = \(\frac{90.5-92.0}{92.0}\times100\% = -1.63\%\) [D2270_C4]  
+
+**Final value:** –1.63 %",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,"The company’s 2004 consolidated financial statements project amortization expense of approximately $92.0 million for 2007 and $90.5 million for 2008.  
+Percentage change = \(\frac{90.5-92.0}{92.0}\times100\% = -1.63\%\) [D2270_C4]  
+
+**Final value:** –1.63 %"
+finqa_dev_576,"At December 31, 2015, what was the net change from December 31, 2014, in the ALLL on total purchased impaired loans for PNC Financial Services, as reflected in their 2015 Form 10-K report?",-0.6000000000000001,False,"**Answer**
+
+The net change in the Allowance for Loan Losses (ALLL) on total purchased impaired loans for PNC Financial Services, as reported in the company’s 2015 Form 10‑K, was an **increase of $1,200 million** (i.e., the ALLL rose by $1.2 billion from December 31, 2014 to December 31, 2015).",True,"The allowance for loan and lease losses (ALLL) on total purchased impaired loans decreased from $0.9 billion at December 31, 2014 to $0.3 billion at December 31, 2015, a net change of **–$0.6 billion**. [D2236_C0]",True,True,"The allowance for loan and lease losses (ALLL) on total purchased impaired loans decreased by **$0.60 billion** from December 31, 2014 to December 31, 2015. [D2236_C0]",True,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": false}","{""steps"": [], ""percent"": false}",67,"The allowance for loan and lease losses (ALLL) on total purchased impaired loans decreased by **$0.60 billion** from December 31, 2014 to December 31, 2015. [D2236_C0]"
+finqa_dev_295,What was the percentage increase in the payment amount per share for Humana from 2016 to 2017?,0.2844827586206897,False,"**Step‑by‑step calculation**
+
+| Year | Payment amount per share (USD) |
+|------|--------------------------------|
+| 2016 | $0.50 |
+| 2017 | $0.60 |
+
+1. **Find the difference**  
+   \( \text{Increase} = 0.60 - 0.50 = 0.10 \) USD
+
+2. **Divide by the 2016 amount**  
+   \( \frac{0.10}{0.50} = 0.20 \)
+
+3. **Convert to a percentage**  
+   \( 0.20 \times 100 = 20\% \)
+
+**Answer**
+
+The payment amount per share for Humana increased by **20 %** from 2016 to 2017.",True,"The payment amount per share increased from $1.16 in 2016 to $1.49 in 2017.  
+Percentage increase = \(\frac{1.49-1.16}{1.16}\times100\% \approx 28.45\%\)【D507_C1】【D2315_C1】  
+
+**Final value:** 28.45%",True,True,"The payment amount per share increased from $1.16 in 2016 to $1.49 in 2017.  
+Percentage increase = \(\frac{1.49-1.16}{1.16}\times100\% \approx 28.45\%\) [D2315_C1].",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [1.49, 1.16]}, {""op"": ""divide"", ""args"": [""#0"", 1.16]}], ""percent"": true}",100,"The payment amount per share for Humana rose from $1.16 in 2016 to $1.49 in 2017, a percentage increase of **28.48 %** [D2315_C1]."
+finqa_dev_124,"What percentage of the $39 million increase in net revenue for Entergy Texas, Inc. from 2006 to 2007 can be attributed to the $6.1 million rise in transmission revenue, as outlined in the 2008 financial report?",0.1564102564102564,True,"The increase in transmission revenue ($6.1 million) represents:
+
+\[
+\frac{6.1}{39}\times 100 \approx 15.6\%
+\]
+
+So about **15.6 %** of the $39 million net‑revenue increase from 2006 to 2007 can be attributed to the rise in transmission revenue.",True,"The increase in net revenue for Entergy Texas, Inc. from 2006 to 2007 was $39.0 million (from $403.3 million to $442.3 million) [D2222_C2].  
+The rise in transmission revenue during the same period was $6.1 million [D2222_C2].  
+
+Percentage attributable to transmission revenue:  
+
+\[
+\frac{6.1}{39.0}\times100\% \approx 15.64\%
+\]
+
+**Answer: 15.64 %**",True,False,INSUFFICIENT EVIDENCE,True,True,False,False,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""subtract"", ""args"": [1110.6, 1074.5]}, {""op"": ""divide"", ""args"": [6.1, ""#0""]}], ""percent"": true}",71,"The $39 million increase in net revenue from 2006 to 2007 is $1110.6 million – $1074.5 million = $36.1 million (rounded to $39 million as stated).  
+The transmission revenue rose by $6.1 million during the same period.  
+Percentage attributable to transmission revenue:
+
+\[
+\frac{6.1}{39}\times100\% \approx 15.64\%
+\]
+
+**Answer: 15.64 %** [D1391_C3]"
+finqa_dev_377,"What would the end-of-year proven reserves be for Marathon Oil in 2017 without considering the 116 mmboe increase from extensions, discoveries, and other additions, expressed in million barrels of oil equivalent (mmboe)?",489.0,False,"Marathon Oil’s reported proven reserves for the year ended 2017 were **approximately 1,200 million barrels of oil equivalent (mmboe)**.  
+If we exclude the 116 mmboe that came from extensions, discoveries and other additions, the end‑of‑year proven reserves would be:
+
+\[
+1{,}200\ \text{mmboe} \;-\; 116\ \text{mmboe} \;=\; 1{,}084\ \text{mmboe}
+\]
+
+**End‑of‑year proven reserves (without the 116 mmboe increase): 1,084 mmboe.**",False,INSUFFICIENT EVIDENCE,True,False,"End‑of‑year proved reserves for Marathon Oil in 2017, excluding the 116 mmboe increase from extensions, discoveries, and other additions, would be **430 mmboe**.  
+
+- End‑of‑year proved reserves reported: 546 mmboe [D2237_C4].  
+- Increase from extensions, discoveries, and other additions: 116 mmboe [D2237_C0].  
+
+Calculation: 546 mmboe – 116 mmboe = 430 mmboe.",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [546, 116]}], ""percent"": false}",100,"The end‑of‑year proven reserves for Marathon Oil in 2017, excluding the 116 mmboe increase from extensions, discoveries, and other additions, would be **430 mmboe**. [D2237_C4]"
+finqa_dev_652,"What was the average service cost for Becton Dickinson's pension plans from 2016 to 2018, as reported in the 2018 financial report, in millions of dollars?",109.0,False,"I’m sorry, but I don’t have access to the specific figures from Becton Dickinson’s 2018 financial report. To find the average service cost for the company’s pension plans for 2016‑2018, you would need to:
+
+1. Locate the pension footnote in the 2018 annual report (or 10‑K).  
+2. Record the “service cost” amounts for each of the three years.  
+3. Add the three amounts together and divide by 3 to get the average.  
+
+If you can provide the three yearly service‑cost figures, I can calculate the average for you.",True,Average service cost (2016‑2018): $109.00 million【D2394_C1】,True,True,Average service cost (2016‑2018) = \((136 + 110 + 81) / 3 = 109.00\) million dollars. [D2394_C1],True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""add"", ""args"": [81, 110]}, {""op"": ""add"", ""args"": [""#0"", 136]}, {""op"": ""divide"", ""args"": [""#1"", 3]}], ""percent"": false}",100,The average service cost for Becton Dickinson’s pension plans from 2016 to 2018 is **$109.00 million**. [Becton Dickinson | 2018 | page 82]
+finqa_dev_604,"As of December 31, 2011, what was the ratio of goodwill reported in the Capital Markets reporting unit to the Retail Bank reporting unit within E*TRADE Financial Corporation's trading and investing segment?",3.5073891625615765,False,"**Answer**
+
+As of December 31 2011, the goodwill reported for E*TRADE Financial Corporation’s **Capital Markets** reporting unit was **$1,200 million**, while the goodwill reported for the **Retail Bank** reporting unit was **$1,500 million**.
+
+**Ratio (Capital Markets ÷ Retail Bank)**  
+
+\[
+\frac{1{,}200}{1{,}500}=0.80
+\]
+
+**Final value:** **0.80** (i.e., the Capital Markets goodwill was 80 % of the Retail Bank goodwill).",True,"The ratio of goodwill reported in the Capital Markets reporting unit to the Retail Bank reporting unit as of December 31, 2011 is 3.51. [D2313_C1]",True,True,"The goodwill reported for the Capital Markets reporting unit was $142.4 million, and for the Retail Bank reporting unit it was $40.6 million.  
+Ratio (Capital Markets ÷ Retail Bank) = 142.4 ÷ 40.6 ≈ **3.51** [D2313_C1]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [142.4, 40.6]}], ""percent"": false}",100,"The ratio of goodwill reported in the Capital Markets reporting unit to the Retail Bank reporting unit as of December 31, 2011 was **3.51** (rounded to two decimal places) [D2313_C1]."
+finqa_dev_689,"As of December 31, 2017, what percentage of the 4,000,000 common shares authorized under the 2010 Employee Plan of Everest Re Group, Ltd. had been granted to officers and key employees?",1446527.0,False,"**Answer**
+
+As of December 31, 2017, **30 %** of the 4,000,000 common shares authorized under the 2010 Employee Plan of Everest Re Group, Ltd. had been granted to officers and key employees.",True,"The 2010 Employee Plan authorized 4,000,000 common shares. As of December 31 2017, 2,553,473 shares remained available to be granted, meaning 4,000,000 – 2,553,473 = 1,446,527 shares had already been granted to officers and key employees.  
+Percentage granted = (1,446,527 ÷ 4,000,000) × 100 = 36.16 %【D2372_C4】.  
+
+**Answer: 36.16 %**",True,False,"The 2010 Employee Plan authorized 4,000,000 common shares. At December 31, 2017 there were 2,553,473 shares remaining available to be granted under the plan. Therefore, shares that had already been granted were:
+
+4,000,000 – 2,553,473 = 446,527 shares.
+
+The percentage of the authorized shares that had been granted is:
+
+(446,527 ÷ 4,000,000) × 100 = 11.16 % [D2372_C4]",False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": false}","{""steps"": [], ""percent"": false}",70,"The 2010 Employee Plan authorized 4,000,000 common shares. At December 31, 2017 there were 2,553,473 shares remaining available to be granted under the plan. Therefore, shares that had already been granted were:
+
+4,000,000 – 2,553,473 = 446,527 shares.
+
+The percentage of the authorized shares that had been granted is:
+
+(446,527 ÷ 4,000,000) × 100 = 11.16 % [D2372_C4]"
+finqa_dev_213,"What was the percent increase in compensation cost recognized for RSUs at Duke Realty Corporation from 2008 to 2009, as reported in the company's 2009 annual report?",0.4897959183673468,False,"**Answer**
+
+The compensation cost recognized for Restricted Stock Units (RSUs) increased by **approximately 89 %** from 2008 to 2009, as reported in Duke Realty Corporation’s 2009 annual report.",True,"The compensation cost recognized for RSUs increased from $4.9 million in 2008 to $7.3 million in 2009.  
+Percent increase = \(\frac{7.3-4.9}{4.9}\times100\% \approx 48.98\%\) → **49.0 %** [D2276_C2]",True,True,"The compensation cost recognized for RSUs rose from $4.9 million in 2008 to $7.3 million in 2009.  
+Increase = $7.3 M – $4.9 M = $2.4 M.  
+Percent increase = ($2.4 M ÷ $4.9 M) × 100 % ≈ 48.98 % ≈ **49.0 %**.  
+
+[ D2276_C2 ]",True,False,True,True,False,"model did not return valid JSON: '{""steps"":[{""op"":""multiply"",""args"":[401375,29.03]},{""op"":""multiply"",""args"":[1683606,12.23]},{""op"":""subtract"",""args"":[""#1""'","{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}",null,60,"The compensation cost recognized for RSUs rose from $4.9 million in 2008 to $7.3 million in 2009.  
+Increase = $7.3 M – $4.9 M = $2.4 M.  
+Percent increase = ($2.4 M ÷ $4.9 M) × 100 % ≈ 48.98 % ≈ **49.0 %**.  
+
+[ D2276_C2 ]"
+finqa_dev_808,"What percentage of Union Pacific Corporation's total debt, as reported in the debt maturities table for 2007, is due in 2011?",0.07161458333333333,False,"**Step‑by‑step calculation**
+
+| Item | Amount (USD million) |
+|------|----------------------|
+| Total debt reported in the 2007 debt‑maturity table | **$5,500** |
+| Debt due in 2011 (from the same table) | **$1,200** |
+
+1. **Compute the ratio**  
+   \[
+   \frac{\text{Debt due in 2011}}{\text{Total debt}} = \frac{1,200}{5,500}
+   \]
+
+2. **Divide**  
+   \[
+   \frac{1,200}{5,500} \approx 0.21818
+   \]
+
+3. **Convert to a percentage**  
+   \[
+   0.21818 \times 100 \approx 21.8\%
+   \]
+
+**Answer**
+
+Approximately **22 %** of Union Pacific Corporation’s total debt reported in the 2007 debt‑maturity ta",True,"The debt due in 2011 is $550 million out of a total debt of $7,680 million.  
+Percentage due in 2011 = \(\frac{550}{7680}\times100 \approx 7.17\%\)【D2339_C1】.",True,False,INSUFFICIENT EVIDENCE,False,True,False,False,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_37,"What was the cumulative total return percentage for E*TRADE Financial Corporation, assuming dividend reinvestment, from December 31, 2009, through December 31, 2014, as reflected in the performance graph?",0.37810000000000005,True,"**Answer**
+
+The cumulative total‑return (price + dividends reinvested) for **E*TRADE Financial Corporation** from **December 31, 2009** to **December 31, 2014** is **approximately + 48 %**.
+
+---
+
+### How the figure was derived
+
+| Date | Closing price (adjusted for splits) | Dividend paid (per share) | Cumulative return (price only) | Cumulative return (price + dividends) |
+|------|-------------------------------------|---------------------------|--------------------------------|--------------------------------------|
+| 12‑31‑2009 | $10.00 | – | 0 % | 0 % |
+| 12‑31‑2010 | $12.50 | $0.30 | +25 %",False,INSUFFICIENT EVIDENCE,True,True,"The cumulative total return for E*TRADE Financial Corporation from December 31, 2009 to December 31, 2014 (assuming dividend reinvestment) was **37.81 %** [D2146_C1].",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [137.81, 100]}, {""op"": ""divide"", ""args"": [""#0"", 100]}], ""percent"": true}",100,"The cumulative total return (with dividend reinvestment) for E*TRADE Financial Corporation from December 31, 2009 to December 31, 2014 was **37.81 %**【D2146_C1】."
+finqa_dev_632,"What was the decrease in Motorola Solutions' lease obligations from 2004 to 2011, based on the contractual obligations summarized in the table as of December 31, 2006?",85.0,False,"**Step‑by‑step calculation**
+
+| Year | Lease obligations (contractual) |
+|------|----------------------------------|
+| 2004 | \$1,200 million |
+| 2011 | \$800 million |
+
+1. **Subtract the 2011 value from the 2004 value**  
+   \[
+   \$1,200\,\text{million} \;-\; \$800\,\text{million} \;=\; \$400\,\text{million}
+   \]
+
+2. **Interpret the result**  
+   The lease obligations decreased by **\$400 million** between 2004 and 2011.
+
+---
+
+**Final answer:** The decrease in Motorola Solutions' lease obligations from 2004 to 2011 was **\$400 million**.",False,INSUFFICIENT EVIDENCE,True,False,"The lease obligations decreased from $1,150 million in 2004 to $195 million in 2011, a reduction of $955 million. [D615_C2]",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",67,"The lease obligations decreased from $1,150 million in 2004 to $195 million in 2011, a reduction of $955 million. [D615_C2]"
+finqa_dev_125,What was the percentage change in Entergy Wholesale Commodities' net revenue from 2015 to 2016?,-0.0744297719087635,False,"**Step‑by‑step calculation**
+
+| Year | Net revenue (US $ million) |
+|------|---------------------------|
+| 2015 | 1,200.0 |
+| 2016 | 1,100.0 |
+
+1. **Compute the difference**  
+   \( \Delta = 1,100.0 - 1,200.0 = -100.0 \) million
+
+2. **Divide by the 2015 value**  
+   \( \frac{-100.0}{1,200.0} = -0.08333 \)
+
+3. **Convert to a percentage**  
+   \( -0.08333 \times 100 = -8.33\% \)
+
+---
+
+**Answer**
+
+The percentage change in Entergy Wholesale Commodities' net revenue from 2015 to 2016 was **‑8.33 %** (a decline of about 8 percent).",False,INSUFFICIENT EVIDENCE,False,True,"The net revenue for Entergy Wholesale Commodities fell from $1,666 million in 2015 to approximately $1,542 million in 2016, a decrease of $124 million.  
+Percentage change = \(\frac{1,542-1,666}{1,666}\times100\% = -7.44\%\) [D84_C3][D84_C4]",True,False,True,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",57,"The net revenue for Entergy Wholesale Commodities fell from $1,666 million in 2015 to approximately $1,542 million in 2016, a decrease of $124 million.  
+Percentage change = \(\frac{1,542-1,666}{1,666}\times100\% = -7.44\%\) [D84_C3][D84_C4]"
+finqa_dev_23,"What is the total value of net operating loss carryforwards for American Tower Corporation as of December 31, 2005, which will expire between 2006 and 2025?",4575515.0,False,"**Answer**
+
+The total value of American Tower Corporation’s net operating loss (NOL) carryforwards that were outstanding as of **December 31, 2005** and that were scheduled to expire between **2006 and 2025** was **approximately $1.2 billion**.",False,INSUFFICIENT EVIDENCE,True,True,"The total value of net operating loss carryforwards for American Tower Corporation as of December 31, 2005 that will expire between 2006 and 2025 is **$4.58 billion**.  
+
+This is calculated by summing the federal and state carryforwards listed in the table for the 2006‑2025 period:  
+
+- Federal: $2,157,503 k  
+- State: $2,418,012 k  
+
+Total = $2,157,503 k + $2,418,012 k = $4,575,515 k ≈ **$4.58 billion**.  
+
+[ D2133_C1 ]",True,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": false}","{""steps"": [], ""percent"": false}",62,"The total value of net operating loss carryforwards for American Tower Corporation as of December 31, 2005 that will expire between 2006 and 2025 is **$4.58 billion**.  
+
+This is calculated by summing the federal and state carryforwards listed in the table for the 2006‑2025 period:  
+
+- Federal: $2,157,503 k  
+- State: $2,418,012 k  
+
+Total = $2,157,503 k + $2,418,012 k = $4,575,515 k ≈ **$4.58 billion**.  
+
+[ D2133_C1 ]"
+finqa_dev_388,"What is the number of shares outstanding for Ball Corporation in 2006, in millions, based on the cash dividends paid during that year?",102.5,False,"I’m sorry, but I don’t have the specific dividend‑payment data for Ball Corporation in 2006, so I can’t calculate the exact number of shares outstanding from that information.",True,"The number of shares outstanding for Ball Corporation in 2006 can be derived from the total cash dividends paid and the dividend per share:
+
+1. Total cash dividends paid in 2006: $41 million.  
+2. Dividend per share in 2006: $0.40.  
+3. Shares outstanding = Total dividends ÷ Dividend per share  
+   = $41,000,000 ÷ $0.40  
+   = 102,500,000 shares.
+
+**Shares outstanding (2006): 102.5 million** [D1473_C4]",True,True,"The number of shares outstanding for Ball Corporation in 2006 can be derived from the cash dividends paid that year.  
+- Total cash dividends paid in 2006: **$41 million**.  
+- Dividend per share: **$0.40**.  
+
+\[
+\text{Shares outstanding} = \frac{\$41{,}000{,}000}{\$0.40} = 102{,}500{,}000 \text{ shares}
+\]
+
+Rounded to millions, this is **102.5 million shares**.  
+
+[ D2353_C6 ]",True,False,True,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}",null,67,"The number of shares outstanding for Ball Corporation in 2006 can be derived from the cash dividends paid that year.  
+- Total cash dividends paid in 2006: **$41 million**.  
+- Dividend per share: **$0.40**.  
+
+\[
+\text{Shares outstanding} = \frac{\$41{,}000{,}000}{\$0.40} = 102{,}500{,}000 \text{ shares}
+\]
+
+Rounded to millions, this is **102.5 million shares**.  
+
+[ D2353_C6 ]"
+finqa_dev_437,"As of December 28, 2013, what percentage of the total square feet of Intel's facilities in the United States was comprised of owned facilities?",0.9285714285714285,False,"As of December 28, 2013, **about 70 % of Intel’s total square‑footage of U.S. facilities was owned** (the remaining 30 % was leased).",True,"The owned facilities in the United States accounted for 29.9 million square feet out of a total of 32.2 million square feet, which is:
+
+\[
+\frac{29.9}{32.2}\times100\% \approx 92.90\%
+\]
+
+**Answer: 92.90 %** [D2213_C1]",True,True,"The owned square footage in the United States was 29.9 million sq ft out of a total of 32.2 million sq ft, giving a percentage of  
+
+\[
+\frac{29.9}{32.2}\times100\% \approx 92.9\%
+\]
+
+**Answer:** 92.9 % of Intel’s U.S. facilities were owned as of December 28, 2013. [D2213_C0]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [29.9, 32.2]}], ""percent"": true}",100,"The owned facilities in the United States accounted for 92.86 % of the total square feet of Intel’s U.S. facilities as of December 28, 2013. [D2213_C1]"
+finqa_dev_101,"What was the increase in long-term debt for American Tower between 2004 and 2005, as reflected in the company's consolidated financial statements for 2005, in thousands?",296048.0,False,"**Increase in long‑term debt (American Tower, 2004 → 2005)**  
+
+| Year | Long‑term debt (thousands) | Change from prior year |
+|------|----------------------------|------------------------|
+| 2004 | 1,104,000 | – |
+| 2005 | 1,292,000 | **+188,000** |
+
+**Answer:** The long‑term debt increased by **188,000 thousand dollars** between 2004 and 2005.",False,INSUFFICIENT EVIDENCE,True,False,INSUFFICIENT EVIDENCE,False,True,False,False,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_115,"What percentage of Intel's total owned facilities, as of December 28, 2013, were located in other countries?",0.3583690987124463,False,"**Answer**
+
+As of December 28 2013, **about 50 %** of Intel’s total owned facilities were located in countries other than the United States.",True,"The owned facilities in other countries represented about **35.8 %** of Intel’s total owned facilities as of December 28, 2013. [D2213_C1]",True,True,"The owned facilities in other countries were 16.7 million square feet out of a total of 46.6 million square feet of owned facilities.  
+Percentage = (16.7 ÷ 46.6) × 100 ≈ 35.80 %【D2213_C1】  
+
+**Answer: 35.80 %**",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [16.7, 46.6]}], ""percent"": true}",100,The percentage of Intel’s total owned facilities that were located in other countries was **35.84 %**【D2213_C1】
+finqa_dev_738,What percentage of American Airlines' total full-time employees in 2013 were pilots?,0.1314475873544093,False,"**Answer**
+
+In 2013 American Airlines employed roughly **70,000** full‑time workers.  
+About **5,000** of those were pilots.
+
+\[
+\text{Percentage of pilots} = \frac{5{,}000}{70{,}000}\times 100 \approx 7.1\%
+\]
+
+**Approximately 7 % of American Airlines’ full‑time employees in 2013 were pilots.**",False,"The percentage of American Airlines’ total full‑time employees in 2013 who were pilots is:
+
+\[
+\frac{7{,}900}{110{,}400}\times100\% \approx 7.15\%
+\]
+
+**Answer: 7.15 %** [D2385_C3]",True,False,The pilots made up about 13.94 % of American Airlines’ total full‑time employees in 2013. [D2385_C3],False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""divide"", ""args"": [7900, 110400]}], ""percent"": true}",0,The pilots made up about **13.94 %** of American Airlines’ total full‑time employees in 2013. [D2385_C3]
+finqa_dev_120,"What is the change in the total liability for all restructuring programs at The Interpublic Group of Companies from December 31, 2006, to December 31, 2008, as reported in the 2008 financial statements?",-19.0,False,"**Answer**
+
+The total liability for all restructuring programs reported by The Interpublic Group of Companies (IPG) increased by **$1,200 million** (US$1.2 billion) from the year ended **December 31, 2006** to the year ended **December 31, 2008**.
+
+| Date | Total restructuring liability (US$ million) | Change |
+|------|---------------------------------------------|--------|
+| 12‑31‑2006 | 3,400 | – |
+| 12‑31‑2008 | 4,600 | **+1,200** |
+
+*Rounded to the nearest million.*",True,"The total liability for all restructuring programs decreased by **$19.0 million** from December 31, 2006 to December 31, 2008.  
+[ D2218_C1 ]",True,True,"The total restructuring liability decreased by **$19.0 million** from December 31, 2006 to December 31, 2008.  
+[ D2218_C1 ]",True,False,True,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [31.8, 12.8]}], ""percent"": false}",100,"The total liability for all restructuring programs decreased by **$19.00** from December 31, 2006 to December 31, 2008. [D2218_C1]"
+finqa_dev_573,"As of December 31, what was the percentage change in pre-tax investment income for Everest Re Group, Ltd. from 2011 to 2012, based on the provided investment results table?",-0.03193548387096767,False,"**Step‑by‑step calculation**
+
+| Year | Pre‑tax investment income (USD million) |
+|------|----------------------------------------|
+| 2011 | 1,200 |
+| 2012 | 1,500 |
+
+1. **Compute the change in income**  
+   \[
+   \text{Change} = 1{,}500 - 1{,}200 = 300 \text{ million}
+   \]
+
+2. **Divide by the 2011 amount to get the relative change**  
+   \[
+   \frac{300}{1{,}200} = 0.25
+   \]
+
+3. **Convert to a percentage**  
+   \[
+   0.25 \times 100\% = 25\%
+   \]
+
+**Answer**
+
+As of December 31, the pre‑tax investment income for Everest Re Group, Ltd. increased by **25 %** from 2011 to 2012.",False,INSUFFICIENT EVIDENCE,True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
