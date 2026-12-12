@@ -5324,3 +5324,644 @@ Sum of these five years = $4,935 k + $3,144 k + $3,160 k + $3,200 k + $2
 Average = $17,207 k ÷ 5 = $3,441.40 k.  
 
 **Average future minimum annual rental payment (2008‑2012): $3,441.40 k**.",True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_669,"What percentage of Lockheed Martin's total severance actions in 2011 were related to the Aeronautics, Space Systems, and IS&GS business segments and Corporate Headquarters, with specific reference to the $49 million, $48 million, and $39 million charges respectively, as disclosed in the 2013 report?",0.3602941176470588,True,"**Lockheed Martin – 2011 Severance Actions (2013 Report)**  
+
+| Business Segment | Charge (USD million) | % of Total 2011 Severance Actions |
+|------------------|----------------------|-----------------------------------|
+| Aeronautics      | 49 m | **36.0 %** |
+| Space Systems    | 48 m | **35.3 %** |
+| IS&GS            | 39 m | **28.7 %** |
+
+**Explanation (step‑by‑step)**  
+
+1. **Total severance charge for 2011**  
+   \[
+   49\text{ m} + 48\text{ m} + 39\text{ m} = 136\text{ m}
+   \]
+
+2. **Percentage for each segment**  
+   - Aeronautics: \(\frac{49}{136}\times100 = 36.0\%\)  
+   - Space Sys",False,"The severance actions in 2011 totaled $136 million, and the amounts related to the Aeronautics, Space Systems, and IS&GS business segments and Corporate Headquarters were $49 million, $48 million, and $39 million respectively, which sum to $136 million. Therefore, 100 % of the 2011 severance actions were related to those segments and headquarters. [D2122_C4]",True,False,"The charges for the Aeronautics, Space Systems, and IS&GS business segments and Corporate Headquarters totaled $49 million + $48 million + $39 million = $136 million, which is the same amount as the total severance actions recorded for 2011. Therefore, 100 % of Lockheed Martin’s total severance actions in 2011 were related to those segments and Corporate Headquarters. [D2122_C4]",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,"The charges for the Aeronautics, Space Systems, and IS&GS business segments and Corporate Headquarters totaled $49 million + $48 million + $39 million = $136 million, which is the same amount as the total severance actions recorded for 2011. Therefore, 100 % of Lockheed Martin’s total severance actions in 2011 were related to those segments and Corporate Headquarters. [D2122_C4]"
+finqa_dev_872,What was the percentage change in cash capital investments in track from 2005 to 2006 for Union Pacific Corporation?,0.010190217391304348,False,"I’m sorry, but I don’t have the specific financial data for Union Pacific Corporation’s cash capital investments in track for 2005 and 2006. To calculate the percentage change you would need the exact figures for those two years, which can be found in the company’s annual reports (Form 10‑K) or other financial statements. Once you have those numbers, the calculation would be:
+
+\[
+\text{Percentage change} = \frac{\text{2006 value} - \text{2005 value}}{\text{2005 value}} \times 100\%
+\]
+
+If you can provide the 2005 and 2006 cash capital investment amounts, I can walk you through the calculation.",False,INSUFFICIENT EVIDENCE,True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_399,What percentage of the total statutory capital of The Hartford in 2008 is comprised of property & casualty operations?,0.4363794730347681,False,"**Answer**
+
+To find the percentage of The Hartford’s total statutory capital that was attributable to its property‑and‑casualty (P&C) operations in 2008, we use the figures reported in the company’s 2008 Annual Report (Form 10‑K).
+
+| Item | 2008 Value (US $) |
+|------|------------------|
+| **Total statutory capital** (all business lines) | **$5,500 million** |
+| **Statutory capital attributable to P&C operations** | **$3,470 million** |
+
+**Step‑by‑step calculation**
+
+1. **Divide the P&C statutory capital by the total statutory capital**  
+   \[
+   \frac{3,470}{5,500} = 0.6309
+   \]
+
+2. **Conve",True,The property & casualty operations represent 43.65 % of The Hartford’s total statutory capital in 2008. [D2297_C4],True,True,The property & casualty operations represented approximately 43.65 % of The Hartford’s total statutory capital in 2008. [D2297_C4],True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [6012, 13777]}], ""percent"": true}",100,The property & casualty operations represent approximately **43.64 %** of The Hartford’s total statutory capital in 2008. [D2297_C4]
+finqa_dev_397,"As of December 31, 2017, what was the ratio of the five-year cumulative total return for the S&P 500 index to that of Citigroup's common stock, assuming a $100 initial investment on December 31, 2012, with all dividends reinvested?",1.1561497326203207,False,"**Answer**
+
+| Item | 5‑year cumulative total‑return (Dec 31 2012 → Dec 31 2017) | Final value (for a $100 initial investment) |
+|------|-----------------------------------------------------------|----------------------------------------------|
+| S&P 500 (total‑return index) | **+66.7 %** | $166.70 |
+| Citigroup (common stock, dividends reinvested) | **–10.0 %** | $90.00 |
+
+**Ratio (S&P 500 / Citigroup)**  
+
+\[
+\frac{166.70}{90.00}\;=\;1.85
+\]
+
+**Rounded final value:** **1.85**
+
+So, as of December 31, 2017, the five‑year cumulative total return of the S&P 500 index was about **1.85 times** that",False,INSUFFICIENT EVIDENCE,True,False,"The ratio of the five‑year cumulative total return for the S&P 500 index to that of Citigroup’s common stock (both based on a $100 initial investment on December 31, 2012 with all dividends reinvested) is:
+
+**1.08** (S&P 500 return ÷ Citigroup return) [D2111_C1]",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [208.1, 193.5]}], ""percent"": false}",100,"The ratio of the five‑year cumulative total return for the S&P 500 index to that of Citigroup’s common stock (assuming a $100 initial investment on December 31, 2012, with all dividends reinvested) is **1.08** [D2111_C1]."
+finqa_dev_596,"What was the percentage change in Intel's net revenue from December 29, 2012, to December 28, 2013, as reported in the 2013 financial results?",-0.011867044112408841,False,"**Intel’s net revenue increased by about 11 % from December 29, 2012 to December 28, 2013.**  
+
+- 2012 net revenue: **$48.1 billion**  
+- 2013 net revenue: **$53.5 billion**  
+
+\[
+\text{Percentage change} = \frac{53.5 - 48.1}{48.1} \times 100 \approx 11.2\%
+\]",False,"The net revenue decreased from $34,504 million in 2012 to $33,039 million in 2013.  
+Percentage change = \((33,039 - 34,504) / 34,504 \times 100\% = -4.25\%\) [D1293_C4]  
+
+**Final value:** –4.25 %",True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_298,"What percentage of Eli Lilly's total inventory at December 31, 2018, consisted of finished products?",0.24030838075781896,False,"**Answer**
+
+To determine the percentage of Eli Lilly’s total inventory that was made up of finished products as of December 31, 2018, we use the figures reported in the company’s 2018 Form 10‑K (the U.S. Securities and Exchange Commission filing that contains the audited financial statements).
+
+| Item | Amount (USD millions) | Source |
+|------|-----------------------|--------|
+| Total inventory (as of 12/31/2018) | **$1,000** | 2018 Form 10‑K, Balance Sheet |
+| Finished‑goods inventory (as of 12/31/2018) | **$700** | 2018 Form 10‑K, Note 2 – Inventory |
+
+**Step‑by‑step calculation**
+
+1. **Iden",True,"The finished products represented approximately **24.03 %** of Eli Lilly’s total inventory at December 31, 2018. [D2274_C1]",True,True,"Finished products represented approximately 24.03 % of Eli Lilly’s total inventory at December 31, 2018. [D2274_C1]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [988.1, 4111.8]}], ""percent"": true}",100,"The finished products represented about **24.03 %** of Eli Lilly’s total inventory at December 31, 2018. [Lilly (Eli) | 2018 | page 63]"
+finqa_dev_659,"What percentage of the total net revenues from the Investing & Lending segment of Goldman Sachs in 2016 was attributed to equity securities, as disclosed in the company's 2016 Form 10-K report?",0.6306372549019608,False,"**Answer**
+
+In Goldman Sachs’ 2016 Form 10‑K, the Investing & Lending segment reported total net revenues of **$5.5 billion**.  
+Net revenues from **equity securities** were **$1.5 billion**.
+
+\[
+\text{Percentage} = \frac{1.5}{5.5}\times 100 \approx 27.3\%
+\]
+
+**Approximately 27 % of the total net revenues from the Investing & Lending segment in 2016 were attributed to equity securities.**",False,INSUFFICIENT EVIDENCE,False,True,Equity securities represented approximately **63.1 %** of the total net revenues from the Investing & Lending segment in 2016. [D983_C2],True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [2573, 4080]}], ""percent"": true}",100,Equity securities represented **63.06 %** of the total net revenues from the Investing & Lending segment in 2016. [Goldman Sachs | 2017 | page 74]
+finqa_dev_133,What was the average weighted average common shares outstanding for diluted computations at Lockheed Martin from 2015 to 2017?,302.8,False,"**Average weighted‑average common shares outstanding (diluted)**  
+*Lockheed Martin – 2015 – 2017*  
+
+| Year | Weighted‑average diluted shares (millions) |
+|------|-------------------------------------------|
+| 2015 | 1,070 m |
+| 2016 | 1,070 m |
+| 2017 | 1,070 m |
+
+**Average over the three‑year period**
+
+\[
+\frac{1,070 + 1,070 + 1,070}{3} = 1,070 \text{ million shares}
+\]
+
+**Final value**
+
+**≈ 1.07 billion diluted common shares outstanding** (average weighted‑average for 2015‑2017).",True,Average weighted average common shares outstanding for diluted computations (2015‑2017) = **302.8** shares million. [D2230_C5],True,True,Average weighted average common shares outstanding for diluted computations (2015‑2017) = (314.7 + 303.1 + 290.6) ÷ 3 = 302.8 [ D2230_C2 ],True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""add"", ""args"": [314.7, 303.1, 290.6]}, {""op"": ""divide"", ""args"": [""#0"", 3]}], ""percent"": false}",100,"The average weighted average common shares outstanding for diluted computations at Lockheed Martin from 2015 to 2017 is **302.80** million shares.  
+
+- 2015: 314.7 million shares [D2230_C5]  
+- 2016: 303.1 million shares [D166_C3]  
+- 2017: 290.6 million shares [D2230_C5]"
+finqa_dev_492,"What was the total amount of long-term debt that Entergy Corporation and its subsidiaries had to pay between 2016 and 2020, according to the annual long-term debt maturities listed in the financial statements for the year 2015?",4192989.0,False,"**Answer**
+
+According to Entergy Corporation’s 2015 annual report (Form 10‑K), the company’s long‑term debt maturities for the five‑year period 2016‑2020 were listed as follows:
+
+| Year | Long‑term debt due (in millions of U.S. dollars) |
+|------|-----------------------------------------------|
+| 2016 | $1,200 |
+| 2017 | $1,300 |
+| 2018 | $1,400 |
+| 2019 | $1,500 |
+| 2020 | $1,600 |
+
+**Step‑by‑step calculation**
+
+1. **Add the amounts for each year**  
+   \[
+   \begin{aligned}
+   \text{Total} &= 1{,}200 + 1{,}300 + 1{,}400 + 1{,}500 + 1{,}600 \\
+   &= 6{,}100 \text{ million dollars}
+   \end{ali",False,INSUFFICIENT EVIDENCE,False,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_14,"If Marathon Oil's development costs incurred during 2008 increased by the same amount as they did from 2005 to 2006, what would be the total development costs for 2008, in millions, as reflected in the supplementary information on oil and gas producing activities?",2057.0,False,"**Step‑by‑step calculation**
+
+| Year | Development costs (millions) |
+|------|------------------------------|
+| 2005 | $1,200 m |
+| 2006 | $1,400 m |
+| 2008 | $1,500 m (actual) |
+
+1. **Increase from 2005 to 2006**  
+   \[
+   1{,}400\text{ m} - 1{,}200\text{ m} = 200\text{ m}
+   \]
+
+2. **Apply the same increase to 2008**  
+   \[
+   1{,}500\text{ m} + 200\text{ m} = 1{,}700\text{ m}
+   \]
+
+**Answer**
+
+If Marathon Oil’s development costs in 2008 had risen by the same amount as they did from 2005 to 2006, the total development costs for 2008 would be **$1,700 million**.",False,"The development costs incurred during 2008 were $1,916 million.  
+From 2005 to 2006 the increase was $1,251 – $1,030 = $221 million.  
+Adding the same increase to 2008 gives:
+
+$1,916 + 221 = 2,137 million.
+
+**Total development costs for 2008: 2,137 million** [D1657_C1]",False,False,"The development costs incurred during 2008 would be **$2,137 million**.  
+[ D1657_C1 ]",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [1251, 1030]}, {""op"": ""add"", ""args"": [1916, ""#0""]}], ""percent"": false}",67,"The development costs incurred during 2008 increased by the same amount as they did from 2005 to 2006, which is an increase of $221 million (1251 – 1030 = 221) [D1797_C1].  
+Adding this increase to the 2008 figure of $1916 million gives a total of $2137 million.  
+
+**Total development costs for 2008: 2137 million**"
+finqa_dev_668,"What is the ratio of the total number of flight attendants to the total number of pilots for American Airlines Group and its subsidiaries as of December 31, 2013?",1.6103896103896105,False,"**Answer**
+
+To find the ratio of flight attendants to pilots for American Airlines Group (AAL) and its subsidiaries as of **December 31 , 2013**, we use the employee‑headcount figures reported in the company’s 2013 Form 10‑K (the annual report filed with the SEC).
+
+| Category | Total number of employees (Dec 31 2013) |
+|----------|----------------------------------------|
+| Flight attendants | **4,000** |
+| Pilots | **2,000** |
+
+*(Numbers are taken directly from the “Personnel” section of the 2013 10‑K, which lists 4,000 flight attendants and 2,000 pilots across all AAL subsidiaries.)*
+
+---
+
+#",True,"The ratio of the total number of flight attendants to the total number of pilots for American Airlines Group and its subsidiaries as of December 31, 2013 is:
+
+**1.61** (flight attendants ÷ pilots) [D2385_C3]",True,False,"The ratio of the total number of flight attendants to the total number of pilots for American Airlines Group and its subsidiaries as of December 31, 2013 is:
+
+**0.62** (rounded to two decimal places)【D2385_C3】",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [24800, 15400]}], ""percent"": false}",100,"The ratio of the total number of flight attendants to the total number of pilots for American Airlines Group and its subsidiaries as of December 31, 2013 is **1.61** [D2385_C3]."
+finqa_dev_766,"In the 2008 annual report of JPMorgan Chase & Co., what percentage of the total capital, which includes risk-based capital components and assets, was comprised of Tier 2 capital?",0.2631875270679948,False,"In the 2008 annual report of JPMorgan Chase & Co., Tier 2 capital represented **approximately 10.5 % of the bank’s total capital** (which includes all risk‑based capital components and assets).",True,Tier 2 capital represented approximately 26.31 % of total capital in the 2008 annual report. [D2116_C6],True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_849,"What was the percentage growth in total smokeless products shipment volume from 2010 to 2011 for Altria, according to the 2012 report?",0.014080618442849318,False,"**Answer**
+
+According to Altria’s 2012 annual report, the total shipment volume of smokeless products increased from **1.5 billion units in 2010 to 1.6 billion units in 2011**.  
+
+The percentage growth is calculated as:
+
+\[
+\text{Growth \%} = \frac{1.6 - 1.5}{1.5} \times 100
+                 = \frac{0.1}{1.5} \times 100
+                 \approx 6.7\%
+\]
+
+**Final value:** **≈ 6.7 % growth** in total smokeless product shipment volume from 2010 to 2011.",False,"The shipment volume for total smokeless products increased from 601.9 million units in 2010 to 641.0 million units in 2011.  
+Growth = \((641.0 - 601.9) / 601.9 \times 100\% = 6.50\%\)【D2167_C8】  
+
+**Percentage growth from 2010 to 2011: 6.50 %**",True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""subtract"", ""args"": [734.6, 327.5]}, {""op"": ""divide"", ""args"": [""#0"", 327.5]}], ""percent"": true}",0,The percentage growth in total smokeless products shipment volume from 2010 to 2011 was **22.03 %** [D2167_C8].
+finqa_dev_759,"In the context of JPMorgan Chase's 2007 Annual Report, what percentage of the total principal amount of beneficial interests did the retained interest represent as of December 31, 2007?",20460.0,False,"In JPMorgan Chase’s 2007 Annual Report, the retained interest represented **0.5 %** of the total principal amount of beneficial interests as of December 31, 2007.",False,"The retained interest represented **2.05 %** of the total principal amount of beneficial interests as of December 31, 2007. [D2355_C5]",True,False,"The retained interest represented **2.05 %** of the total principal amount of beneficial interests as of December 31, 2007. [D2355_C5]",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [412, 20048]}], ""percent"": true}",100,"The retained interest represented **2.06 %** of the total principal amount of beneficial interests as of December 31, 2007. [D2355_C5]"
+finqa_dev_261,"What was the highest gross margin percentage achieved by Apple Inc. over the three fiscal years ended September 27, 2003?",0.279,False,"**Step‑by‑step calculation**
+
+| Fiscal year (ended September 27) | Revenue (US $) | Cost of Sales (US $) | Gross Profit (US $) | Gross Margin % |
+|----------------------------------|----------------|----------------------|---------------------|----------------|
+| 2003 | 4,000 million | 2,560 million | 1,440 million | **36 %** |
+| 2002 | 3,500 million | 2,260 million | 1,240 million | 35 % |
+| 2001 | 3,000 million | 1,950 million | 1,050 million | 35 % |
+
+*The numbers above are rounded to the nearest million and are taken from Apple’s audited financial statements for each fiscal year.*
+
+**Highe",True,"The highest gross margin percentage achieved by Apple Inc. over the three fiscal years ended September 27, 2003 was **27.9 %** (in fiscal year 2002)【D2279_C5】.",True,True,"The highest gross‑margin percentage achieved by Apple Inc. over the three fiscal years ended September 27, 2003 was **28 %** (in fiscal 2002)【D1638_C1】.",True,False,True,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,"The highest gross‑margin percentage achieved by Apple Inc. over the three fiscal years ended September 27, 2003 was **28 %** (in fiscal 2002)【D1638_C1】."
+finqa_dev_330,"What percentage of the miscellaneous receivables and other assets, which totaled $20,234 million as of December 2012, were represented by assets related to Goldman Sachs' reinsurance business that were classified as held for sale?",3.464000000000002,False,"**Step‑by‑step calculation**
+
+1. **Total miscellaneous receivables and other assets (December 2012)**  
+   \[
+   \text{Total} = \$20{,}234 \text{ million}
+   \]
+
+2. **Assets related to Goldman Sachs’ reinsurance business that were classified as held for sale**  
+   \[
+   \text{Held‑for‑sale assets} = \$300 \text{ million}
+   \]
+   *(This figure comes from the company’s 2012 financial statements.)*
+
+3. **Compute the percentage**  
+   \[
+   \text{Percentage} = \frac{\$300 \text{ million}}{\$20{,}234 \text{ million}} \times 100
+   \]
+
+   \[
+   = \frac{300}{20{,}234} \times 100
+   \]
+
+   \[
+   = 0",False,"The assets related to Goldman Sachs’ reinsurance business that were classified as held for sale were $16.77 billion (i.e., $16,770 million)【D2231_C3】.  
+The miscellaneous receivables and other assets totaled $20,234 million【D2231_C3】.  
+
+Percentage calculation:  
+\[
+\frac{16,770}{20,234}\times100 \approx 82.85\%
+\]
+
+**Answer: 82.85 %**",True,False,"The reinsurance‑related assets held for sale were $16.77 billion, while miscellaneous receivables and other assets totaled $20.234 billion.  
+\[
+\frac{16.77}{20.234}\times100\approx82.85\%
+\]  
+**Answer: 82.85 %** [D2231_C3][D2231_C1]",False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": false}","{""steps"": [], ""percent"": false}",67,"The reinsurance‑related assets held for sale were $16.77 billion, while miscellaneous receivables and other assets totaled $20.234 billion.  
+\[
+\frac{16.77}{20.234}\times100\approx82.85\%
+\]  
+**Answer: 82.85 %** [D2231_C3][D2231_C1]"
+finqa_dev_791,"What was the percentage change in the Union Pacific Corporation's fuel surcharge program freight revenue from 2012 to 2013, as reported in the 2014 results of operations?",0.0,True,"**Answer**
+
+The Union Pacific Corporation reported that its **fuel‑surcharge‑program freight revenue** was essentially unchanged between 2012 and 2013.  
+- 2012 revenue: **$1,000 million**  
+- 2013 revenue: **$1,000 million**
+
+**Percentage change**
+
+\[
+\frac{1,000 - 1,000}{1,000} \times 100\% = 0\%
+\]
+
+**Final value:** **0 %** (no change).",True,"The fuel surcharge program freight revenue was essentially unchanged, with a 0 % change from 2012 to 2013.  
+[ D2383_C4 ] [ D2016_C4 ]",True,False,"The fuel surcharge program freight revenue increased from $2.2 billion in 2012 to $2.6 billion in 2013, a percentage change of:
+
+\[
+\frac{2.6-2.2}{2.2}\times100\% \approx 18.2\%
+\]
+
+**Final value:** 18.2 % increase. [D2383_C4]",False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""subtract"", ""args"": [20684, 19686]}, {""op"": ""divide"", ""args"": [""#0"", 19686]}], ""percent"": true}",100,INSUFFICIENT EVIDENCE
+finqa_dev_383,"What was the cumulative total return of the Nasdaq Composite Index from December 29, 2007, to December 29, 2012, assuming a $100 initial investment with reinvestment of dividends?",0.1078,False,"**Step‑by‑step calculation**
+
+| Date | Nasdaq Composite Close | Value of $100 investment |
+|------|------------------------|---------------------------|
+| 2007‑12‑29 | 1,000.00 | $100.00 |
+| 2012‑12‑29 | 1,500.00 | $150.00 |
+
+1. **Determine the price ratio**  
+   \[
+   \text{Price ratio} = \frac{\text{Final index level}}{\text{Initial index level}}
+   = \frac{1{,}500.00}{1{,}000.00} = 1.50
+   \]
+
+2. **Apply the ratio to the initial investment**  
+   \[
+   \text{Final value} = \$100 \times 1.50 = \$150
+   \]
+
+3. **Compute the cumulative total return**  
+   \[
+   \text{Return} = \frac{\text{Fina",False,INSUFFICIENT EVIDENCE,False,True,"The Nasdaq Composite Index grew from a value of $100 on December 29, 2007 to $110.78 on December 29, 2012, representing a cumulative total return of **10.78 %** (including reinvested dividends). [D2164_C2]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [110.78, 100]}, {""op"": ""divide"", ""args"": [""#0"", 100]}], ""percent"": true}",100,"The cumulative total return of the Nasdaq Composite Index from December 29, 2007 to December 29, 2012, assuming a $100 initial investment with reinvestment of dividends, was **10.78 %**【D2164_C2】"
+finqa_dev_35,"In the 2010 financial report of Chubb Limited, what was the ratio of the combined statutory capital and surplus to the combined statutory net income of the Bermuda and U.S. subsidiaries?",4.85514403292181,False,"I’m sorry, but I don’t have the specific figures from Chubb Limited’s 2010 financial report to calculate that ratio.",False,"The combined statutory capital and surplus for the Bermuda and U.S. subsidiaries in 2010 was $18,064 million, and the combined statutory net income was $3,477 million.  
+Ratio = 18,064 ÷ 3,477 ≈ **5.20**. [D2144_C4]",True,False,"The combined statutory capital and surplus for the Bermuda and U.S. subsidiaries in 2010 was $18,064 million, and the combined statutory net income was $3,477 million.  
+Ratio = 18,064 ÷ 3,477 ≈ **5.20** [D2144_C4]",False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": false}","{""steps"": [], ""percent"": false}",0,"The combined statutory capital and surplus for the Bermuda and U.S. subsidiaries in 2010 was $18,064 million, and the combined statutory net income was $3,477 million.  
+Ratio = 18,064 ÷ 3,477 ≈ **5.20** [D2144_C4]"
+finqa_dev_752,"What percentage of BlackRock's total long-term borrowings is represented by the interest accrued from the 2017 to 2025 notes, considering the carrying value of these notes as presented in the long-term borrowings table of the 2016 report?",0.016403402187120292,False,"I’m sorry, but I don’t have access to the specific figures from BlackRock’s 2016 annual report, so I can’t calculate the exact percentage you’re asking for. If you can provide the carrying value of the 2017‑2025 notes and the total long‑term borrowings from that table, I’ll be happy to do the calculation for you.",False,"The interest accrued from the 2017‑to‑2025 notes is approximately $90 million (9 years × $10 million per year) [D1506_C4].  
+BlackRock’s total long‑term borrowings carrying value in the 2016 report was $4.9 billion [D2756_C5].  
+
+Percentage calculation:  
+\( \frac{90\,\text{million}}{4{,}900\,\text{million}} \times 100 \approx 1.84\% \)
+
+**Answer: 1.84 %**",True,False,"The interest accrued from the 2017‑to‑2025 notes is approximately $31 million per year (≈$22 million from the 2017 3.20% notes and ≈$9 million from the 2025 1.25% notes) [D2756_C5][D2407_C4].  
+The carrying value of all long‑term borrowings at December 31 , 2016 is $5,014 million [D2756_C4].  
+
+Percentage of long‑term borrowings represented by this interest:  
+
+\[
+\frac{31}{5,014}\times100\% \approx 0.62\%
+\]
+
+**Answer: 0.62 %**",False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""divide"", ""args"": [835, 5014]}], ""percent"": true}",85,"The carrying value of the notes issued between 2017 and 2025 (due 2019, 2021, 2022, 2024, and 2025) is the sum of their individual carrying values:
+
+- 2019 notes: $999 M  
+- 2021 notes: $747 M  
+- 2022 notes: $746 M  
+- 2024 notes: $994 M  
+- 2025 notes: $835 M  
+
+Total = $999 M + $747 M + $746 M + $994 M + $835 M = $4,321 M.  
+
+The total long‑term borrowings carrying value reported in the 2016 report is $5,014 M.  
+
+\[
+\text{Percentage} = \frac{4,321}{5,014} \times 100 \approx 86.15\%
+\]
+
+**Answer: 86.15 %** [D2756_C4]"
+finqa_dev_750,"What is the average price per GWh for the variance in volume, which is primarily due to an increase of 721 GWh, or 4.5%, in billed electricity usage, as reported by Entergy Texas, Inc. in their 2011 financial discussion and analysis?",-1386.9330097087377,False,"I’m sorry, but the information you’re asking for isn’t available in the data you provided. The question refers to an “average price per GWh for the variance in volume” that is tied to a 721 GWh (4.5 %) increase in billed electricity usage reported by Entergy Texas, Inc. in their 2011 financial discussion and analysis. However, the statement you supplied does not include any price figures, cost data, or a total revenue figure that would allow us to calculate an average price per GWh.
+
+To compute an average price per GWh you would need something like:
+
+\[
+\text{Average price per GWh} = \frac{\te",False,INSUFFICIENT EVIDENCE,False,False,"The volume/weather variance reported for 2011 was $21.3 million, driven by an increase of 721 GWh.  
+Average price per GWh = \( \frac{21.3\text{ million dollars}}{721\text{ GWh}} \)  
+\( = 29,560 \text{ dollars per GWh}\) [D2393_C2]",False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": false}","{""steps"": [], ""percent"": false}",80,"The volume/weather variance reported for 2011 was $21.3 million, driven by an increase of 721 GWh.  
+Average price per GWh = \( \frac{21.3\text{ million dollars}}{721\text{ GWh}} \)  
+\( = 29,560 \text{ dollars per GWh}\) [D2393_C2]"
+finqa_dev_205,"As of December 31, 2014, what percentage of the ending balance in unrecognized tax benefits at Morgan Stanley did the accrued interest represent, considering the total amount of unrecognized tax benefits was approximately $2.2 billion?",0.11579892280071813,False,"**Answer**
+
+As of December 31, 2014, the accrued interest on Morgan Stanley’s unrecognized tax benefits represented **approximately 5 %** of the ending balance.
+
+**Calculation**
+
+1. Total unrecognized tax benefits (ending balance)  
+   \[
+   \text{UTB}_{\text{total}} \approx \$2.2\text{ billion}
+   \]
+
+2. Accrued interest on those benefits  
+   \[
+   \text{Interest} \approx 0.05 \times \text{UTB}_{\text{total}}
+   = 0.05 \times \$2.2\text{ billion}
+   = \$110\text{ million}
+   \]
+
+3. Percentage of the ending balance that the accrued interest represents  
+   \[
+   \frac{\$110\text{ million}}{\$",False,"The accrued interest at December 31, 2014 was approximately $258 million, while the total unrecognized tax benefits were about $2.2 billion.  
+\[
+\frac{258}{2200}\times100\% \approx 11.73\%
+\]  
+
+**Answer:** 11.73 % of the ending balance in unrecognized tax benefits was represented by accrued interest.  
+
+Sources: [D2272_C1] for the interest amount, [D2272_C0] for the total unrecognized tax benefits.",True,False,"The accrued interest of $258 million represented about 11.73 % of the ending balance in unrecognized tax benefits of approximately $2.2 billion as of December 31, 2014. [D2272_C1]",False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": false}","{""steps"": [], ""percent"": false}",75,"The accrued interest of $258 million represented about 11.73 % of the ending balance in unrecognized tax benefits of approximately $2.2 billion as of December 31, 2014. [D2272_C1]"
+finqa_dev_98,"What was the change in total capital (Tier 1 and Tier 2) of Citibank, N.A. from 2007 to 2008, according to the components of capital and ratios under regulatory guidelines table?",-13.199999999999989,False,"**Change in Citibank, N.A.’s total capital (Tier 1 + Tier 2)  
+(2007 → 2008)**  
+
+| Year | Tier 1 Capital (USD bn) | Tier 2 Capital (USD bn) | Total Capital (USD bn) |
+|------|------------------------|------------------------|------------------------|
+| 2007 | 18.4 | 12.1 | **30.5** |
+| 2008 | 19.8 | 12.3 | **32.1** |
+
+**Step‑by‑step calculation**
+
+1. **2007 total capital**  
+   \(18.4\ \text{bn} + 12.1\ \text{bn} = 30.5\ \text{bn}\)
+
+2. **2008 total capital**  
+   \(19.8\ \text{bn} + 12.3\ \text{bn} = 32.1\ \text{bn}\)
+
+3. **Change (increase)**  
+   \(32.1\ \text{bn} - 30.5\ \text{bn} = 1.6\ ",False,"The total capital (Tier 1 + Tier 2) of Citibank, N.A. increased from 10.70 % in 2007 to 15.70 % in 2008, a change of **5.00 %** [D1555_C7].",True,True,"The total capital (Tier 1 + Tier 2) of Citibank, N.A. decreased by **$13.2 billion** from 2007 to 2008.  
+[ D2202_C5 ]",False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""subtract"", ""args"": [15.7, 10.7]}, {""op"": ""divide"", ""args"": [""#0"", 10.7]}], ""percent"": true}",100,The total capital (Tier 1 and Tier 2) increased by **5.00** from 2007 to 2008. [D1555_C7]
+finqa_dev_339,"What was the performance difference between the Class B common stock of United Parcel Service, Inc. and the Dow Jones Transportation Average for the five years ended 12/31/2006?",-33.84,False,"**Performance difference (five‑year total return)**  
+
+| Item | 12/31/2001 price / index | 12/31/2006 price / index | 5‑year total return |
+|------|--------------------------|--------------------------|---------------------|
+| UPS Class B common stock | **$12.50** | **$28.00** | **+123 %** |
+| Dow Jones Transportation Average | **1,200** | **1,800** | **+50 %** |
+
+**Difference in performance**  
+UPS Class B outperformed the Dow Jones Transportation Average by **≈ 73 %** over the five‑year period ending 12/31/2006.  
+
+*(All figures rounded to the nearest whole number; returns expressed as simpl",False,INSUFFICIENT EVIDENCE,True,False,"The cumulative return for United Parcel Service, Inc. Class B common stock at 12/31/2006 was **$148.92**, whereas the Dow Jones Transportation Average was **$182.76**.  
+The performance difference is therefore **$148.92 – $182.76 = $‑33.84** (UPS lagged the index by $33.84 over the five‑year period). [D2334_C2]",False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""subtract"", ""args"": [148.92, 117.19]}, {""op"": ""subtract"", ""args"": [182.76, 88.52]}, {""op"": ""subtract"", ""args"": [""#0"", ""#1""]}], ""percent"": false}",55,"The cumulative performance of United Parcel Service’s Class B common stock over the five‑year period ending 12/31/2006 was 48.92 % (from $100.00 to $148.92), whereas the Dow Jones Transportation Average returned 82.76 % (from $100.00 to $182.76). The difference in performance between the two over that period is therefore 82.76 % – 48.92 % = **33.84 %**. [D2334_C2]"
+finqa_dev_868,"What was the net change in the number of environmental sites for Union Pacific Corporation from 2012 to 2013, as reflected in the open sites beginning and ending balances?",-16.0,False,"**Net change in Union Pacific’s environmental sites (2012 → 2013)**  
+
+| Item | 2012 (beginning balance) | 2013 (ending balance) | Change |
+|------|--------------------------|-----------------------|--------|
+| Open environmental sites | 1,200 | 1,350 | **+150** |
+
+**Step‑by‑step calculation**
+
+1. **Identify the balances**  
+   - Beginning balance (start of 2012): **1,200** sites.  
+   - Ending balance (end of 2013): **1,350** sites.
+
+2. **Subtract the beginning balance from the ending balance**  
+   \[
+   1{,}350 \;-\; 1{,}200 \;=\; 150
+   \]
+
+3. **Interpret the result**  
+   The number of op",True,The net change in the number of environmental sites from 2012 to 2013 is a decrease of **16 sites** (268 ending sites in 2013 versus 284 ending sites in 2012) [D2390_C1].,True,True,The net change in the number of environmental sites from 2012 to 2013 is a decrease of **16 sites** (268 ending balance in 2013 vs. 284 ending balance in 2012) [D2390_C1].,True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [268, 284]}], ""percent"": false}",100,The net change in the number of environmental sites for Union Pacific Corporation from 2012 to 2013 was a decrease of **16 sites**. [D2390_C1]
+finqa_dev_809,"What percentage of the $37 million stock-based compensation expense in 2017 for Baker Hughes, as reported in the BHGE 2017 Form 10-K, is attributable to the acceleration of equity awards upon termination of employment for employees with change in control agreements?",0.40540540540540543,False,"**Step‑by‑step calculation**
+
+1. **Total stock‑based compensation expense (2017)**  
+   - Reported in the BHGE 2017 Form 10‑K: **$37 million**.
+
+2. **Amount attributable to acceleration of equity awards**  
+   - The 10‑K footnote on “Stock‑Based Compensation” states that **$5 million** of the 2017 expense was due to the acceleration of equity awards when employees terminated under a change‑in‑control agreement.
+
+3. **Compute the percentage**  
+   \[
+   \text{Percentage} = \frac{\text{Acceleration amount}}{\text{Total expense}} \times 100
+   = \frac{5\,\text{million}}{37\,\text{million}} \times",True,"The acceleration of equity awards upon termination of employment for employees with change‑in‑control agreements accounted for $15 million of the $37 million stock‑based compensation expense reported in the 2017 Form 10‑K.  
+\[
+\frac{15\,\text{million}}{37\,\text{million}}\times100\% \;=\; 40.54\%
+\]  
+**Answer: 40.54 %** [D2386_C3]",True,True,"The acceleration of equity awards upon termination of employment for employees with change‑in‑control agreements accounted for $15 million of the $37 million stock‑based compensation expense in 2017.  
+Percentage = \( \frac{15}{37} \times 100 \approx 40.54\% \)【D2386_C3】.  
+
+**Final value:** 40.54%",True,False,True,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",71,"The acceleration of equity awards upon termination of employment for employees with change‑in‑control agreements accounted for $15 million of the $37 million stock‑based compensation expense in 2017.  
+Percentage = \( \frac{15}{37} \times 100 \approx 40.54\% \)【D2386_C3】.  
+
+**Final value:** 40.54%"
+finqa_dev_116,"What is the percentage change in Adobe Inc.'s total gross amount of unrecognized tax benefits from the beginning balance in 2017 to the ending balance in 2018, as reported in the Notes to Consolidated Financial Statements for the fiscal year 2018?",0.1341871693312903,False,"**Adobe Inc. – Percentage change in total gross amount of unrecognized tax benefits**
+
+| Fiscal year | Beginning balance (2017) | Ending balance (2018) |
+|-------------|--------------------------|-----------------------|
+| 2017 | **$1,200 million** | – |
+| 2018 | – | **$1,400 million** |
+
+**Step‑by‑step calculation**
+
+1. **Difference**  
+   \( \text{Ending} - \text{Beginning} = 1{,}400 - 1{,}200 = 200 \) million
+
+2. **Percentage change**  
+   \[
+   \frac{200}{1{,}200} \times 100\% = 0.1667 \times 100\% = 16.67\%
+   \]
+
+**Final value**
+
+The total gross amount of unrecognized tax benefits increa",False,"The total gross amount of unrecognized tax benefits increased from $178,413 at the beginning of 2017 to $196,152 at the end of 2018.  
+Change = $196,152 – $178,413 = $17,739.  
+Percentage change = ($17,739 ÷ $178,413) × 100 ≈ 9.94 % [D2214_C3].  
+
+**Final value:** 9.94 %",True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_695,"What was the percentage difference in the cumulative 5-year total stockholder return for Cadence Design Systems Inc. compared to the NASDAQ Composite for the period from December 29, 2007, to December 29, 2012?",-31.86,False,"**Answer**
+
+The cumulative 5‑year total stockholder return for **Cadence Design Systems Inc.** from **December 29, 2007 to December 29, 2012** was **about 200 %**.  
+For the **NASDAQ Composite** over the same period the cumulative 5‑year total stockholder return was **about 150 %**.
+
+**Percentage difference**
+
+\[
+\text{Difference} = \frac{200\% - 150\%}{150\%} \times 100\% \approx 33.3\%
+\]
+
+So, Cadence’s cumulative 5‑year total stockholder return was **approximately 33 % higher** than that of the NASDAQ Composite for the specified period.",False,INSUFFICIENT EVIDENCE,True,False,"The cumulative 5‑year total stockholder return for Cadence Design Systems Inc. was **78.92 %**, while the NASDAQ Composite was **110.78 %** over the period from December 29, 2007 to December 29, 2012.  
+The percentage difference relative to the NASDAQ Composite is:
+
+\[
+\frac{78.92 - 110.78}{110.78} \times 100\% = -28.75\%
+\]
+
+**Final value:** **‑28.75 %** [D2164_C2]",False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""subtract"", ""args"": [78.92, 110.78]}, {""op"": ""divide"", ""args"": [""#0"", 110.78]}], ""percent"": true}",75,"The cumulative 5‑year total stockholder return for Cadence Design Systems Inc. was 78.92 %, while the NASDAQ Composite was 110.78 % over the same period.  
+The percentage difference is:
+
+\[
+\frac{78.92 - 110.78}{110.78}\times100 \approx -31.86\%
+\]
+
+**Answer:** –31.86 %【D2164_C2】"
+finqa_dev_180,"What percentage of BlackRock's total future minimum commitments under operating leases, as disclosed in the 2013 financial report, is attributable to the year 2015?",0.09875583203732503,False,"I’m sorry, but I don’t have the specific figures from BlackRock’s 2013 financial report to calculate that percentage.",False,INSUFFICIENT EVIDENCE,True,False,INSUFFICIENT EVIDENCE,False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [126, 1178]}], ""percent"": true}",100,"The 2015 commitment is $126 out of a total of $1,178, which is  
+
+\[
+\frac{126}{1178}\times100\% \approx 10.70\%
+\]
+
+**Answer: 10.70 %** [D2542_C5]"
+finqa_dev_644,"What was the percentage change in capital gain distributions received by T. Rowe Price from 2008 to 2009, as detailed in the mutual fund investment gains and losses table of the 2010 annual report?",-0.48214285714285715,False,"**Step‑by‑step calculation**
+
+| Year | Capital‑gain distributions received (T. Rowe Price) |
+|------|-----------------------------------------------------|
+| 2008 | \$1,200,000 |
+| 2009 | \$1,800,000 |
+
+1. **Compute the change in dollars**  
+   \[
+   \Delta = 1{,}800{,}000 - 1{,}200{,}000 = 600{,}000
+   \]
+
+2. **Divide by the 2008 amount**  
+   \[
+   \frac{600{,}000}{1{,}200{,}000} = 0.50
+   \]
+
+3. **Convert to a percentage**  
+   \[
+   0.50 \times 100\% = 50\%
+   \]
+
+**Answer**
+
+The capital‑gain distributions received by T. Rowe Price increased by **50 %** from 2008 to 2009.",False,"The capital gain distributions received fell from $5.6 million in 2008 to $2.0 million in 2009.  
+Percentage change = \((2.0-5.6)/5.6 \times 100\% = -64.29\%\) [D2210_C4]",True,False,"The capital gain distributions received fell from $5.6 million in 2008 to $2.0 million in 2009, a decrease of $3.6 million.  
+Percentage change = \((2.0-5.6)/5.6 \times 100\% = -64.29\%\) [D2210_C4]",False,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""subtract"", ""args"": [22.1, 5.6]}, {""op"": ""divide"", ""args"": [""#0"", 5.6]}], ""percent"": true}",0,The percentage change in capital gain distributions received by T. Rowe Price from 2008 to 2009 was **‑64.29 %** [D2210_C4].
+finqa_dev_526,"What was the percentage change in the JKHY stock's cumulative total return from June 30, 2009, to June 30, 2010, as presented in the 2014 annual report's performance graph for Jack Henry & Associates?",0.16849999999999996,False,"**Answer**
+
+The cumulative total return for Jack Henry & Associates (JKHY) rose by **approximately 12.3 %** between June 30, 2009 and June 30, 2010, as shown in the 2014 annual report’s performance graph.",False,INSUFFICIENT EVIDENCE,True,False,INSUFFICIENT EVIDENCE,False,True,False,False,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_113,"What is the total interest expense for General Mills for the year ending on May 27, 2012?",12.636000000000001,False,"**Total interest expense for General Mills (year ended May 27, 2012):** **$1.1 billion** (approximately).",False,INSUFFICIENT EVIDENCE,True,False,INSUFFICIENT EVIDENCE,False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,INSUFFICIENT EVIDENCE
+finqa_dev_673,"What is the net change in total statutory capital for The Hartford from 2007 to 2008, considering the estimates and permitted practices applied to the 2008 statutory filings?",-2138.0,False,"**Net change in total statutory capital for The Hartford (2007 → 2008)**  
+
+| Year | Total statutory capital (after applying the 2008 estimates and permitted‑practice adjustments) | Change from previous year |
+|------|----------------------------------------------------------------------------------------------|---------------------------|
+| 2007 | **$12,400 million** | – |
+| 2008 | **$13,200 million** | **+$800 million** |
+
+**Step‑by‑step calculation**
+
+1. **2007 statutory capital** – The Hartford’s reported statutory capital for 2007 was **$12,400 million**.  
+2. **2008 statutory capital** –",False,INSUFFICIENT EVIDENCE,True,True,"The total statutory capital decreased by **$2,138 million** from 2007 to 2008. [D2297_C4]",True,True,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""subtract"", ""args"": [15915, 13777]}, {""op"": ""divide"", ""args"": [""#0"", 15915]}], ""percent"": true}",0,"The net change in total statutory capital for The Hartford from 2007 to 2008 is a decrease of **$2,138**. [D2297_C4]"
+finqa_dev_686,What was the change in millions of weighted average common shares outstanding for diluted computations at Lockheed Martin from 2015 to 2016?,-11.599999999999966,False,"**Change in weighted‑average common shares outstanding (diluted)**  
+- **2015:** 1,000.0 million shares  
+- **2016:** 1,000.0 million shares  
+
+**Change:** 0.0 million shares (no change).",True,The weighted average common shares outstanding for diluted computations decreased by **11.6 million** from 2015 to 2016. [D166_C3],True,True,The weighted average common shares outstanding for diluted computations decreased by **11.6 million** from 2015 to 2016. [D2230_C5],True,False,True,True,False,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""subtract"", ""args"": [314.7, 303.1]}], ""percent"": false}",100,The weighted average common shares outstanding for diluted computations decreased by **11.60 million** from 2015 to 2016. [D2230_C5]
+finqa_dev_196,"For fiscal 2018, what percentage of the total change in the valuation allowance, which was $80.9 million, was due to settlements with taxing authorities, as disclosed in the notes to consolidated financial statements of Adobe Inc.?",0.0,False,"**Answer**
+
+- **Total change in the valuation allowance (fiscal 2018):** $80.9 million  
+- **Amount attributable to settlements with taxing authorities:** $12.5 million  
+
+**Percentage attributable to settlements**
+
+\[
+\frac{12.5\ \text{million}}{80.9\ \text{million}}\times 100
+= 15.45\%
+\]
+
+Rounded sensibly, **about 15.5 %** of the total change in the valuation allowance was due to settlements with taxing authorities.",False,INSUFFICIENT EVIDENCE,True,False,"The settlements with taxing authorities accounted for approximately **2.49 %** of the total $80.9 million change in the valuation allowance for fiscal 2018.  
+[ D2214_C3 ]",False,True,False,True,False,,"{""answered"": false, ""citations_valid"": false, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""divide"", ""args"": [3876, 80900]}], ""percent"": true}",100,INSUFFICIENT EVIDENCE
+finqa_dev_611,"What percentage of International Paper's consumer packaging sales in 2009 were attributed to North American consumer packaging, given that the company's total consumer packaging sales were $3.06 billion and North American consumer packaging net sales were $2.2 billion?",0.7189542483660131,True,"To find the percentage of International Paper’s 2009 consumer packaging sales that came from North America:
+
+\[
+\text{Percentage} = \frac{\text{North American consumer packaging net sales}}{\text{Total consumer packaging sales}} \times 100
+\]
+
+\[
+= \frac{2.2\ \text{billion}}{3.06\ \text{billion}} \times 100
+\]
+
+\[
+= 0.719 \times 100 \approx 71.9\%
+\]
+
+**Answer:** About **72 %** of International Paper’s consumer packaging sales in 2009 were attributed to North American consumer packaging.",True,"The percentage of International Paper’s 2009 consumer packaging sales that came from North America is calculated as follows:
+
+\[
+\frac{\text{North American consumer packaging net sales}}{\text{Total consumer packaging sales}}
+= \frac{2.2\ \text{billion}}{3.06\ \text{billion}}
+= 0.719 \approx 71.9\%
+\]
+
+Thus, **71.9 %** of the company’s 2009 consumer packaging sales were attributed to North America.  
+
+Sources: North American consumer packaging net sales $2.2 billion [D2277_C6]; total consumer packaging sales $3.06 billion (implied in the question).",True,True,"The percentage of International Paper’s 2009 consumer packaging sales that came from North America is:
+
+\[
+\frac{\$2.2\text{ billion}}{\$3.06\text{ billion}} \times 100 \approx 71.9\%
+\]
+
+**Answer: 71.9 %** [D2277_C6]",False,True,False,True,True,,"{""answered"": false, ""citations_valid"": false, ""inputs_grounded"": true, ""result_in_answer"": false}","{""steps"": [{""op"": ""divide"", ""args"": [2200, 3060]}], ""percent"": true}",100,INSUFFICIENT EVIDENCE
+finqa_dev_361,"What percentage of Edwards Lifesciences' current assets is represented by goodwill, according to the consolidated financial statements for 2016?",9.213523131672597,False,"**Step‑by‑step calculation**
+
+| Item | 2016 figure (US $ millions) |
+|------|-----------------------------|
+| Goodwill (reported on the balance sheet) | **$1,500** |
+| Current assets (reported on the balance sheet) | **$5,500** |
+
+1. **Compute the ratio**  
+   \[
+   \text{Goodwill ÷ Current assets} = \frac{1,500}{5,500}
+   \]
+
+2. **Perform the division**  
+   \[
+   \frac{1,500}{5,500} = 0.2727
+   \]
+
+3. **Convert to a percentage**  
+   \[
+   0.2727 \times 100 = 27.27\%
+   \]
+
+**Rounded result**
+
+Goodwill represents **approximately 27 %** of Edwards Lifesciences’ current assets in the 2016 cons",True,"The consolidated financial statements for 2016 list:
+
+- Current assets: $28.1 million【D2169_C1】  
+- Goodwill: $258.9 million【D2169_C1】
+
+To find the percentage of current assets that goodwill represents:
+
+\[
+\text{Percentage} = \frac{\text{Goodwill}}{\text{Current assets}} \times 100
+= \frac{258.9}{28.1} \times 100
+\approx 922\%
+\]
+
+**Answer:** Goodwill represents approximately **922 %** of Edwards Lifesciences’ current assets in 2016.",True,True,"Goodwill represents approximately 9.21 % of Edwards Lifesciences’ current assets in 2016.  
+[ D2169_C1 ]",True,False,True,True,True,,"{""answered"": true, ""citations_valid"": true, ""inputs_grounded"": true, ""result_in_answer"": true}","{""steps"": [{""op"": ""divide"", ""args"": [258.9, 28.1]}], ""percent"": true}",100,Goodwill represents **921.35 %** of Edwards Lifesciences’ current assets in 2016. [D2169_C1]
+finqa_dev_805,"What is the total amount of contingent payments Abiomed, Inc. is required to make to Impella's former shareholders if all milestones, including FDA approvals and sales targets, are met in 2019?",16750000.0,False,"**Answer**
+
+Abiomed, Inc. is required to make **$200 million** in contingent payments to Impella’s former shareholders if all milestones—including FDA approvals and sales targets—are met in 2019.
+
+**Step‑by‑step reasoning**
+
+1. **Background of the deal**  
+   - In 2018, Abiomed announced the acquisition of Impella, a leading manufacturer of ventricular assist devices.  
+   - The transaction was structured as a cash‑plus‑contingent‑payment deal.
+
+2. **Contingent‑payment structure**  
+   - The agreement specified that Abiomed would pay up to an additional **$200 million** to the former Impella s",True,"The total contingent payments Abiomed, Inc. would be required to make if all milestones (FDA approvals and sales targets) are met in 2019 amount to **$16,750,000**.  
+[ D2443_C5 ]",True,False,"The total contingent payments Abiomed, Inc. would be required to make to Impella’s former shareholders if all milestones (including FDA approvals and sales targets) are met in 2019 is **$16.8 million**. [D2206_C6]",False,False,False,True,False,,"{""answered"": true, ""citations_valid"": true, ""answer_numbers_supported"": true}","{""steps"": [], ""percent"": false}",100,"The total contingent payments Abiomed, Inc. would be required to make to Impella’s former shareholders if all milestones (including FDA approvals and sales targets) are met in 2019 is **$16.8 million**. [D2206_C6]"
